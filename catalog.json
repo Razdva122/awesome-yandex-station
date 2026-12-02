@@ -22,6 +22,34 @@
   },
   "projects": [
     {
+      "name": "YaJarvis", "icon": "robot", "accent": "peach", "category": "voice", "stars": 73,
+      "repo": "https://github.com/newfpv/YaJarvis",
+      "description": "Разговаривайте с AI, слушайте YouTube и управляйте умным домом прямо со Станции.",
+      "requirements": "Root и сетевой ADB. Компьютер нужен для установки. Для AI — аккаунт или ключ выбранного сервиса.",
+      "features": [
+        "Локальное слово активации «Джарвис» и выбор AI-провайдера",
+        "Музыка с YouTube и интеграции умного дома через плагины",
+        "Веб-панель, несколько ассистентов и плагины на Lua и Rust",
+        "Работа на колонке рядом со штатной Алисой"
+      ],
+      "screenshot": {
+        "file": "assets/screenshots/yajarvis.png",
+        "alt": "Панель YaJarvis с диалогом, состоянием колонки и музыкальным плеером",
+        "source": "https://github.com/newfpv/YaJarvis/blob/main/docs/screenshots/dashboard.png",
+        "width": 2000,
+        "height": 1125
+      },
+      "compatibility": [
+        {"model":"lite1","status":"tested","note":"Автор подтверждает проверку полного голосового тракта на Лайт первого поколения. Точная прошивка не указана."},
+        {"model":"lite2","status":"experimental","note":"Установщик определяет модель. Работа микрофона и подсветки зависит от прошивки."},
+        {"model":"mini1","status":"experimental"},{"model":"mini2","status":"experimental"},
+        {"model":"mini3","status":"experimental"},{"model":"mini3pro","status":"experimental"},
+        {"model":"midi","variant":"Cucumber","status":"experimental"},
+        {"model":"station2","status":"experimental"},{"model":"station3","status":"experimental"},
+        {"model":"street","status":"experimental"}
+      ]
+    },
+    {
       "name": "YAM", "icon": "box", "accent": "lilac", "category": "packages", "stars": 175,
       "repo": "https://github.com/nyakokitsu/yam",
       "description": "Устанавливайте программы прямо на Станцию.",
