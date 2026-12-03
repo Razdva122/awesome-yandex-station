@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-01T22:48:37.476Z",
+  "checkedAt": "2026-12-03T03:58:04.948Z",
   "repositories": {
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 73,
+      "stars": 75,
       "release": {
-        "version": "v0.10.27",
-        "publishedAt": "2026-11-30T08:00:58Z",
-        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.10.27"
+        "version": "v0.10.28",
+        "publishedAt": "2026-12-02T14:30:36Z",
+        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.10.28"
       }
     },
     "https://github.com/nyakokitsu/yam": {
-      "stars": 184,
+      "stars": 186,
       "release": {
         "version": "yam-v0.2.5",
         "publishedAt": "2026-10-31T17:57:19Z",
@@ -44,9 +44,9 @@
     "https://github.com/Horohi/soloist-station-lite": {
       "stars": 32,
       "release": {
-        "version": "v1.6.0",
-        "publishedAt": "2026-12-01T14:07:40Z",
-        "url": "https://github.com/Horohi/soloist-station-lite/releases/tag/v1.6.0"
+        "version": "v1.6.1",
+        "publishedAt": "2026-12-02T14:49:46Z",
+        "url": "https://github.com/Horohi/soloist-station-lite/releases/tag/v1.6.1"
       }
     },
     "https://github.com/awtainq/Alice-apple-music": {
@@ -96,9 +96,9 @@
     "https://github.com/celebeing/yastationd": {
       "stars": 7,
       "release": {
-        "version": "v0.37.0",
-        "publishedAt": "2026-11-30T22:41:58Z",
-        "url": "https://github.com/celebeing/yastationd/releases/tag/v0.37.0"
+        "version": "v0.38.0",
+        "publishedAt": "2026-12-02T19:41:22Z",
+        "url": "https://github.com/celebeing/yastationd/releases/tag/v0.38.0"
       }
     },
     "https://github.com/chrometechhype/alice-control-center": {
@@ -112,9 +112,9 @@
     "https://github.com/ryysel/Station-airplay": {
       "stars": 8,
       "release": {
-        "version": "v2.1.21",
-        "publishedAt": "2026-11-26T21:30:45Z",
-        "url": "https://github.com/ryysel/Station-airplay/releases/tag/v2.1.21"
+        "version": "v2.1.22",
+        "publishedAt": "2026-12-02T18:10:32Z",
+        "url": "https://github.com/ryysel/Station-airplay/releases/tag/v2.1.22"
       }
     },
     "https://github.com/qwikly3/NabuStation": {
@@ -142,7 +142,7 @@
       "release": null
     },
     "https://github.com/skrashevich/quasar-bridge": {
-      "stars": 105,
+      "stars": 108,
       "release": {
         "version": "v0.8.2",
         "publishedAt": "2026-11-22T11:20:42Z",
