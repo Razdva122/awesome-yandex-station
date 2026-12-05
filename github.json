@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-04T05:20:03.352Z",
+  "checkedAt": "2026-12-05T13:28:21.372Z",
   "repositories": {
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 79,
+      "stars": 85,
       "release": {
-        "version": "v0.10.29",
-        "publishedAt": "2026-12-03T10:51:18Z",
-        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.10.29"
+        "version": "v0.10.32",
+        "publishedAt": "2026-12-05T11:52:56Z",
+        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.10.32"
       }
     },
     "https://github.com/nyakokitsu/yam": {
@@ -18,7 +18,7 @@
       }
     },
     "https://github.com/Morvex885/pulsar": {
-      "stars": 129,
+      "stars": 130,
       "release": {
         "version": "v0.7.0",
         "publishedAt": "2026-11-26T23:27:32Z",
@@ -42,11 +42,11 @@
       }
     },
     "https://github.com/Horohi/soloist-station-lite": {
-      "stars": 32,
+      "stars": 33,
       "release": {
-        "version": "v1.6.1",
-        "publishedAt": "2026-12-02T14:49:46Z",
-        "url": "https://github.com/Horohi/soloist-station-lite/releases/tag/v1.6.1"
+        "version": "v1.6.2",
+        "publishedAt": "2026-12-05T07:28:55Z",
+        "url": "https://github.com/Horohi/soloist-station-lite/releases/tag/v1.6.2"
       }
     },
     "https://github.com/awtainq/Alice-apple-music": {
@@ -60,13 +60,13 @@
     "https://github.com/rodyatotu/soundya": {
       "stars": 40,
       "release": {
-        "version": "v0.6.3",
-        "publishedAt": "2026-11-20T02:19:52Z",
-        "url": "https://github.com/rodyatotu/soundya/releases/tag/v0.6.3"
+        "version": "v0.7.0",
+        "publishedAt": "2026-12-04T15:07:56Z",
+        "url": "https://github.com/rodyatotu/soundya/releases/tag/v0.7.0"
       }
     },
     "https://github.com/SPAWNRYS-ban/ytm-alice": {
-      "stars": 39,
+      "stars": 40,
       "release": {
         "version": "v0.7.7",
         "publishedAt": "2026-11-24T15:27:57Z",
@@ -86,7 +86,7 @@
       "release": null
     },
     "https://github.com/rison1337/Alisa-ChatGPT-voice-assistant": {
-      "stars": 79,
+      "stars": 80,
       "release": {
         "version": "v0.3.12",
         "publishedAt": "2026-12-03T15:16:02Z",
@@ -142,7 +142,7 @@
       "release": null
     },
     "https://github.com/skrashevich/quasar-bridge": {
-      "stars": 112,
+      "stars": 117,
       "release": {
         "version": "v0.8.2",
         "publishedAt": "2026-11-22T11:20:42Z",
