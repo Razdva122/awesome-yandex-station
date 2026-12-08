@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-07T15:39:56.659Z",
+  "checkedAt": "2026-12-08T15:39:53.270Z",
   "repositories": {
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 89,
+      "stars": 90,
       "release": {
-        "version": "v0.10.33",
-        "publishedAt": "2026-12-07T11:36:07Z",
-        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.10.33"
+        "version": "v0.10.35",
+        "publishedAt": "2026-12-08T15:29:21Z",
+        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.10.35"
       }
     },
     "https://github.com/nyakokitsu/yam": {
-      "stars": 186,
+      "stars": 187,
       "release": {
         "version": "yam-v0.2.5",
         "publishedAt": "2026-10-31T17:57:19Z",
@@ -42,7 +42,7 @@
       }
     },
     "https://github.com/Horohi/soloist-station-lite": {
-      "stars": 33,
+      "stars": 32,
       "release": {
         "version": "v1.6.2",
         "publishedAt": "2026-12-05T07:28:55Z",
@@ -86,7 +86,7 @@
       "release": null
     },
     "https://github.com/rison1337/Alisa-ChatGPT-voice-assistant": {
-      "stars": 83,
+      "stars": 84,
       "release": {
         "version": "v0.3.12",
         "publishedAt": "2026-12-03T15:16:02Z",
@@ -104,9 +104,9 @@
     "https://github.com/chrometechhype/alice-control-center": {
       "stars": 14,
       "release": {
-        "version": "v1.0.0-alpha.20",
-        "publishedAt": "2026-11-03T18:38:26Z",
-        "url": "https://github.com/chrometechhype/alice-control-center/releases/tag/v1.0.0-alpha.20"
+        "version": "v1.0.0-alpha.26",
+        "publishedAt": "2026-12-07T20:09:39Z",
+        "url": "https://github.com/chrometechhype/alice-control-center/releases/tag/v1.0.0-alpha.26"
       }
     },
     "https://github.com/ryysel/Station-airplay": {
@@ -142,7 +142,7 @@
       "release": null
     },
     "https://github.com/skrashevich/quasar-bridge": {
-      "stars": 120,
+      "stars": 121,
       "release": {
         "version": "v0.8.2",
         "publishedAt": "2026-11-22T11:20:42Z",
