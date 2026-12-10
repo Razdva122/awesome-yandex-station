@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-09T18:00:08.646Z",
+  "checkedAt": "2026-12-10T19:51:32.374Z",
   "repositories": {
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 97,
+      "stars": 101,
       "release": {
-        "version": "v0.10.35",
-        "publishedAt": "2026-12-08T15:29:21Z",
-        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.10.35"
+        "version": "v0.10.38",
+        "publishedAt": "2026-12-10T13:27:20Z",
+        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.10.38"
       }
     },
     "https://github.com/nyakokitsu/yam": {
@@ -18,7 +18,7 @@
       }
     },
     "https://github.com/Morvex885/pulsar": {
-      "stars": 134,
+      "stars": 136,
       "release": {
         "version": "v0.7.1",
         "publishedAt": "2026-12-07T10:24:21Z",
@@ -68,17 +68,17 @@
     "https://github.com/SPAWNRYS-ban/ytm-alice": {
       "stars": 40,
       "release": {
-        "version": "v0.7.7",
-        "publishedAt": "2026-11-24T15:27:57Z",
-        "url": "https://github.com/SPAWNRYS-ban/ytm-alice/releases/tag/v0.7.7"
+        "version": "v0.7.8",
+        "publishedAt": "2026-12-10T05:34:17Z",
+        "url": "https://github.com/SPAWNRYS-ban/ytm-alice/releases/tag/v0.7.8"
       }
     },
     "https://github.com/nyakokitsu/luna": {
       "stars": 28,
       "release": {
-        "version": "v0.2.39",
-        "publishedAt": "2026-11-20T18:24:33Z",
-        "url": "https://github.com/nyakokitsu/luna/releases/tag/v0.2.39"
+        "version": "v0.2.43",
+        "publishedAt": "2026-12-10T19:06:00Z",
+        "url": "https://github.com/nyakokitsu/luna/releases/tag/v0.2.43"
       }
     },
     "https://github.com/hu553in/yandex-station-chatgpt-voice": {
@@ -86,7 +86,7 @@
       "release": null
     },
     "https://github.com/rison1337/Alisa-ChatGPT-voice-assistant": {
-      "stars": 85,
+      "stars": 87,
       "release": {
         "version": "v0.3.12",
         "publishedAt": "2026-12-03T15:16:02Z",
@@ -96,9 +96,9 @@
     "https://github.com/celebeing/yastationd": {
       "stars": 7,
       "release": {
-        "version": "v0.39.0",
-        "publishedAt": "2026-12-03T20:51:22Z",
-        "url": "https://github.com/celebeing/yastationd/releases/tag/v0.39.0"
+        "version": "v0.40.0",
+        "publishedAt": "2026-12-09T19:17:57Z",
+        "url": "https://github.com/celebeing/yastationd/releases/tag/v0.40.0"
       }
     },
     "https://github.com/chrometechhype/alice-control-center": {
@@ -110,7 +110,7 @@
       }
     },
     "https://github.com/ryysel/Station-airplay": {
-      "stars": 8,
+      "stars": 9,
       "release": {
         "version": "v2.1.22",
         "publishedAt": "2026-12-02T18:10:32Z",
@@ -142,7 +142,7 @@
       "release": null
     },
     "https://github.com/skrashevich/quasar-bridge": {
-      "stars": 121,
+      "stars": 122,
       "release": {
         "version": "v0.8.2",
         "publishedAt": "2026-11-22T11:20:42Z",
