@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-12T19:47:22.896Z",
+  "checkedAt": "2026-12-13T19:13:43.037Z",
   "repositories": {
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 116,
+      "stars": 119,
       "release": {
         "version": "v0.10.39",
         "publishedAt": "2026-12-11T05:58:15Z",
@@ -10,7 +10,7 @@
       }
     },
     "https://github.com/nyakokitsu/yam": {
-      "stars": 188,
+      "stars": 189,
       "release": {
         "version": "yam-v0.2.5",
         "publishedAt": "2026-10-31T17:57:19Z",
@@ -26,7 +26,7 @@
       }
     },
     "https://github.com/dimap/yapanel-web": {
-      "stars": 104,
+      "stars": 105,
       "release": {
         "version": "v0.3.1",
         "publishedAt": "2026-11-08T23:07:41Z",
@@ -94,7 +94,7 @@
       }
     },
     "https://github.com/celebeing/yastationd": {
-      "stars": 7,
+      "stars": 8,
       "release": {
         "version": "v0.40.1",
         "publishedAt": "2026-12-11T23:58:27Z",
@@ -138,11 +138,11 @@
       "release": null
     },
     "https://github.com/e2ret/noema-alice": {
-      "stars": 17,
+      "stars": 18,
       "release": null
     },
     "https://github.com/skrashevich/quasar-bridge": {
-      "stars": 123,
+      "stars": 124,
       "release": {
         "version": "v0.8.2",
         "publishedAt": "2026-11-22T11:20:42Z",
