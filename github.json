@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-14T21:07:16.209Z",
+  "checkedAt": "2026-12-16T00:30:19.970Z",
   "repositories": {
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 122,
+      "stars": 124,
       "release": {
         "version": "v0.10.39",
         "publishedAt": "2026-12-11T05:58:15Z",
@@ -10,7 +10,7 @@
       }
     },
     "https://github.com/nyakokitsu/yam": {
-      "stars": 189,
+      "stars": 193,
       "release": {
         "version": "yam-v0.2.5",
         "publishedAt": "2026-10-31T17:57:19Z",
@@ -86,7 +86,7 @@
       "release": null
     },
     "https://github.com/rison1337/Alisa-ChatGPT-voice-assistant": {
-      "stars": 90,
+      "stars": 92,
       "release": {
         "version": "v0.3.12",
         "publishedAt": "2026-12-03T15:16:02Z",
@@ -128,9 +128,9 @@
     "https://github.com/RoBiN19666/midipult": {
       "stars": 16,
       "release": {
-        "version": "v0.6.94",
-        "publishedAt": "2026-11-23T18:59:49Z",
-        "url": "https://github.com/RoBiN19666/midipult/releases/tag/v0.6.94"
+        "version": "v0.8.5",
+        "publishedAt": "2026-12-15T17:34:03Z",
+        "url": "https://github.com/RoBiN19666/midipult/releases/tag/v0.8.5"
       }
     },
     "https://github.com/derangedabbot/zvuk-yandex-station-player": {
@@ -142,7 +142,7 @@
       "release": null
     },
     "https://github.com/skrashevich/quasar-bridge": {
-      "stars": 124,
+      "stars": 125,
       "release": {
         "version": "v0.8.2",
         "publishedAt": "2026-11-22T11:20:42Z",
