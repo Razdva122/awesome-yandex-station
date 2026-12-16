@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-16T00:30:19.970Z",
+  "checkedAt": "2026-12-16T15:28:24.962Z",
   "repositories": {
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 124,
+      "stars": 126,
       "release": {
         "version": "v0.10.39",
         "publishedAt": "2026-12-11T05:58:15Z",
@@ -18,7 +18,7 @@
       }
     },
     "https://github.com/Morvex885/pulsar": {
-      "stars": 137,
+      "stars": 138,
       "release": {
         "version": "v0.7.2",
         "publishedAt": "2026-12-14T09:48:45Z",
@@ -34,7 +34,7 @@
       }
     },
     "https://github.com/klockky/spotiya": {
-      "stars": 61,
+      "stars": 62,
       "release": {
         "version": "v0.10.1",
         "publishedAt": "2026-11-06T20:37:07Z",
@@ -86,7 +86,7 @@
       "release": null
     },
     "https://github.com/rison1337/Alisa-ChatGPT-voice-assistant": {
-      "stars": 92,
+      "stars": 93,
       "release": {
         "version": "v0.3.12",
         "publishedAt": "2026-12-03T15:16:02Z",
@@ -142,7 +142,7 @@
       "release": null
     },
     "https://github.com/skrashevich/quasar-bridge": {
-      "stars": 125,
+      "stars": 126,
       "release": {
         "version": "v0.8.2",
         "publishedAt": "2026-11-22T11:20:42Z",
