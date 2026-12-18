@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T11:02:57.606Z",
+  "checkedAt": "2026-12-18T10:38:40.580Z",
   "repositories": {
     "https://github.com/newfpv/YaJarvis": {
       "stars": 128,
@@ -18,11 +18,11 @@
       }
     },
     "https://github.com/Morvex885/pulsar": {
-      "stars": 138,
+      "stars": 140,
       "release": {
-        "version": "v0.8.0",
-        "publishedAt": "2026-12-16T22:20:30Z",
-        "url": "https://github.com/Morvex885/pulsar/releases/tag/v0.8.0"
+        "version": "v0.9.0",
+        "publishedAt": "2026-12-17T14:20:53Z",
+        "url": "https://github.com/Morvex885/pulsar/releases/tag/v0.9.0"
       }
     },
     "https://github.com/dimap/yapanel-web": {
@@ -58,7 +58,7 @@
       }
     },
     "https://github.com/rodyatotu/soundya": {
-      "stars": 40,
+      "stars": 41,
       "release": {
         "version": "v0.7.1",
         "publishedAt": "2026-12-06T13:19:22Z",
