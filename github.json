@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-18T10:38:40.580Z",
+  "checkedAt": "2026-12-19T10:08:19.809Z",
   "repositories": {
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 128,
+      "stars": 131,
       "release": {
         "version": "v0.10.39",
         "publishedAt": "2026-12-11T05:58:15Z",
@@ -18,7 +18,7 @@
       }
     },
     "https://github.com/Morvex885/pulsar": {
-      "stars": 140,
+      "stars": 143,
       "release": {
         "version": "v0.9.0",
         "publishedAt": "2026-12-17T14:20:53Z",
@@ -104,9 +104,9 @@
     "https://github.com/chrometechhype/alice-control-center": {
       "stars": 14,
       "release": {
-        "version": "v1.0.0-alpha.29",
-        "publishedAt": "2026-12-14T20:49:29Z",
-        "url": "https://github.com/chrometechhype/alice-control-center/releases/tag/v1.0.0-alpha.29"
+        "version": "v1.0.0-alpha.31",
+        "publishedAt": "2026-12-18T15:39:15Z",
+        "url": "https://github.com/chrometechhype/alice-control-center/releases/tag/v1.0.0-alpha.31"
       }
     },
     "https://github.com/ryysel/Station-airplay": {
@@ -126,7 +126,7 @@
       }
     },
     "https://github.com/RoBiN19666/midipult": {
-      "stars": 16,
+      "stars": 17,
       "release": {
         "version": "v0.8.5",
         "publishedAt": "2026-12-15T17:34:03Z",
@@ -142,7 +142,7 @@
       "release": null
     },
     "https://github.com/skrashevich/quasar-bridge": {
-      "stars": 126,
+      "stars": 128,
       "release": {
         "version": "v0.8.2",
         "publishedAt": "2026-11-22T11:20:42Z",
