@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-20T10:14:03.548Z",
+  "checkedAt": "2026-12-21T11:58:28.053Z",
   "repositories": {
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 134,
+      "stars": 139,
       "release": {
-        "version": "v0.10.39",
-        "publishedAt": "2026-12-11T05:58:15Z",
-        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.10.39"
+        "version": "v0.11.1",
+        "publishedAt": "2026-12-20T20:04:48Z",
+        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.11.1"
       }
     },
     "https://github.com/nyakokitsu/yam": {
-      "stars": 194,
+      "stars": 193,
       "release": {
         "version": "yam-v0.2.5",
         "publishedAt": "2026-10-31T17:57:19Z",
@@ -18,7 +18,7 @@
       }
     },
     "https://github.com/Morvex885/pulsar": {
-      "stars": 146,
+      "stars": 147,
       "release": {
         "version": "v0.9.0",
         "publishedAt": "2026-12-17T14:20:53Z",
@@ -86,7 +86,7 @@
       "release": null
     },
     "https://github.com/rison1337/Alisa-ChatGPT-voice-assistant": {
-      "stars": 95,
+      "stars": 96,
       "release": {
         "version": "v0.3.12",
         "publishedAt": "2026-12-03T15:16:02Z",
