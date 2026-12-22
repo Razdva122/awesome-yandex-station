@@ -1,6 +1,22 @@
 {
   "checkedAt": "2026-12-22T11:45:25.434Z",
   "repositories": {
+    "https://github.com/Olegu621/OPENSTATION": {
+      "stars": 104,
+      "release": {
+        "version": "v2.0.26",
+        "publishedAt": "2026-12-22T12:44:15Z",
+        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.26"
+      }
+    },
+    "https://github.com/trudenboy/ma-provider-yandex-station": {
+      "stars": 11,
+      "release": {
+        "version": "v1.9.2",
+        "publishedAt": "2026-12-18T18:38:14Z",
+        "url": "https://github.com/trudenboy/ma-provider-yandex-station/releases/tag/v1.9.2"
+      }
+    },
     "https://github.com/Roboct424/ya-station-wifi-pairing": {
       "stars": 2,
       "release": {

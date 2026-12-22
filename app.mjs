@@ -1,6 +1,8 @@
 import { filterProjects } from './catalog.mjs';
 
 const icons = {
+  'open-station': '<rect x="7" y="2" width="10" height="20" rx="3"/><circle cx="12" cy="8" r="2"/><path d="M10 15h4m-4 3h4M3 9v6m18-6v6"/>',
+  'music-library': '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 7h3m-3 4h3m4 5V8l4-1v8"/><ellipse cx="12.5" cy="16.5" rx="1.5" ry="1.5"/><ellipse cx="16.5" cy="15.5" rx="1.5" ry="1.5"/>',
   wifi: '<path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="20" r="1"/>',
   robot: '<rect x="4" y="7" width="16" height="13" rx="4"/><path d="M12 3v4M2 12h2m16 0h2M8 16h8"/><circle cx="8" cy="12" r="1"/><circle cx="16" cy="12" r="1"/>',
   box: '<path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z M4 7.5l8 4.5 8-4.5 M12 12v9 M8 5.25l8 4.5"/>',
