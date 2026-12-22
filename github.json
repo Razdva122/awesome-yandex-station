@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-21T11:58:28.053Z",
+  "checkedAt": "2026-12-22T11:45:25.434Z",
   "repositories": {
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 139,
+      "stars": 145,
       "release": {
-        "version": "v0.11.1",
-        "publishedAt": "2026-12-20T20:04:48Z",
-        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.11.1"
+        "version": "v0.11.2",
+        "publishedAt": "2026-12-21T15:01:17Z",
+        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.11.2"
       }
     },
     "https://github.com/nyakokitsu/yam": {
-      "stars": 193,
+      "stars": 194,
       "release": {
         "version": "yam-v0.2.5",
         "publishedAt": "2026-10-31T17:57:19Z",
@@ -18,7 +18,7 @@
       }
     },
     "https://github.com/Morvex885/pulsar": {
-      "stars": 147,
+      "stars": 151,
       "release": {
         "version": "v0.9.0",
         "publishedAt": "2026-12-17T14:20:53Z",
@@ -128,9 +128,9 @@
     "https://github.com/RoBiN19666/midipult": {
       "stars": 17,
       "release": {
-        "version": "v0.8.5",
-        "publishedAt": "2026-12-15T17:34:03Z",
-        "url": "https://github.com/RoBiN19666/midipult/releases/tag/v0.8.5"
+        "version": "v0.9.0",
+        "publishedAt": "2026-12-21T19:14:04Z",
+        "url": "https://github.com/RoBiN19666/midipult/releases/tag/v0.9.0"
       }
     },
     "https://github.com/derangedabbot/zvuk-yandex-station-player": {
@@ -142,7 +142,7 @@
       "release": null
     },
     "https://github.com/skrashevich/quasar-bridge": {
-      "stars": 129,
+      "stars": 131,
       "release": {
         "version": "v0.8.2",
         "publishedAt": "2026-11-22T11:20:42Z",
