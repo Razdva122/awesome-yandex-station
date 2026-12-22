@@ -1,6 +1,14 @@
 {
   "checkedAt": "2026-12-22T11:45:25.434Z",
   "repositories": {
+    "https://github.com/Roboct424/ya-station-wifi-pairing": {
+      "stars": 2,
+      "release": {
+        "version": "v1.3.1",
+        "publishedAt": "2026-11-22T08:40:18Z",
+        "url": "https://github.com/Roboct424/ya-station-wifi-pairing/releases/tag/v1.3.1"
+      }
+    },
     "https://github.com/newfpv/YaJarvis": {
       "stars": 145,
       "release": {
