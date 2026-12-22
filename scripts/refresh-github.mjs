@@ -39,7 +39,15 @@ for (const project of catalog.projects) {
   repositories[project.repo] = {
     stars: metadata.stargazers_count,
     release: release
-      ? { version: release.tag_name, publishedAt: release.published_at, url: release.html_url }
+      ? {
+          version: release.tag_name,
+          publishedAt: release.published_at,
+          url: release.html_url,
+          ...(project.yamInstall?.platforms && {
+            packages: release.assets.filter(asset => asset.state === 'uploaded' && asset.name.endsWith('.yampkg'))
+              .map(asset => asset.name).sort()
+          })
+        }
       : null
   };
 }

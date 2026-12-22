@@ -2,6 +2,18 @@ function normalize(value) {
   return value.toLocaleLowerCase('ru').replaceAll('ё', 'е');
 }
 
+// Platform IDs are specific to the project. Only offer files present in this release.
+export function yamPackages(install, release) {
+  if (!install?.platforms || !release?.version?.match(/^v?\d+(?:\.\d+)+$/)) return [];
+  const version = release.version.replace(/^v/, '');
+  return Object.entries(install.platforms).flatMap(([model, platform]) => {
+    const file = `${install.prefix}-${version}-${platform}.yampkg`;
+    if (!/^[a-z0-9][a-z0-9._-]+\.yampkg$/.test(file) || !release.packages?.includes(file)) return [];
+    const command = [`yam install ${file}`, install.afterInstall].filter(Boolean).join('\n');
+    return [{ model, file, command }];
+  });
+}
+
 export function filterProjects(projects, filters, models, categories) {
   const words = normalize(filters.query || '').trim().split(/\s+/).filter(Boolean);
 
@@ -16,6 +28,8 @@ export function filterProjects(projects, filters, models, categories) {
       project.description,
       ...(project.features || []),
       project.requirements,
+      project.compatibilityNote,
+      project.yamInstall ? 'YAM' : '',
       categories[project.category],
       ...compatibility.flatMap(item => [`Станция ${models[item.model]}`, item.variant, item.firmware, item.note])
     ].join(' '));

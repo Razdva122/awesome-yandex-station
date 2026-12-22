@@ -25,8 +25,6 @@
   --peach-bg: #422f29;
   --green: #adf1c7;
   --green-bg: #233b31;
-  --rose: #ffaebd;
-  --rose-bg: #432733;
   --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
   --frame: 1200px;
@@ -89,12 +87,15 @@ h1 { font-size: clamp(36px, 4.7vw, 66px); line-height: .99; font-weight: 770; le
 .category-label { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); font-size: 12px; }
 .category-label svg { width: 14px; height: 14px; flex: none; }
 .category-option .category-label { min-height: 44px; padding: 8px 12px; gap: 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); font-size: 13px; }
-.category-option .category-label svg { width: 17px; height: 17px; }
+.category-option .category-label svg { width: 18px; height: 18px; color: var(--icon-fg, currentColor); }
 .category-option:hover .category-label { border-color: var(--subtle); }
-.category-radio:checked + .category-label { border-color: var(--violet); color: var(--lilac); background: var(--lilac-bg); }
+.category-radio:checked + .category-label { border-color: var(--icon-fg, var(--violet)); color: var(--icon-fg, var(--lilac)); background: var(--icon-bg, var(--lilac-bg)); }
 .category-radio:focus-visible + .category-label { outline: 2px solid var(--violet); outline-offset: 3px; }
 .star-notice { display: flex; align-items: flex-start; gap: 12px; margin-top: 16px; padding: 12px 16px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--muted); font-size: 14px; }
-.star-notice-icon { flex: none; color: var(--violet); font-size: 24px; line-height: 1; }
+[data-icon] svg { display: block; width: 16px; height: 16px; }
+.star-notice-icon { flex: none; color: var(--violet); }
+.star-notice-icon svg { width: 21px; height: 21px; }
+.icon-button svg { width: 22px; height: 22px; }
 .star-notice p + p { margin-top: 4px; }
 .star-notice strong { color: var(--text); }
 .result-bar { display: flex; align-items: center; gap: 16px; min-height: 52px; color: var(--muted); }
@@ -108,14 +109,13 @@ h1 { font-size: clamp(36px, 4.7vw, 66px); line-height: .99; font-weight: 770; le
 .project:hover { border-color: var(--subtle); }
 .project-top, .detail-top { display: flex; align-items: center; gap: 12px; }
 .project-top > div, .detail-top > div { min-width: 0; }
-.project-icon { display: grid; place-items: center; flex: none; width: 47px; height: 47px; border-radius: 11px; color: var(--icon-fg); background: var(--icon-bg); }
-.project-icon svg { width: 25px; height: 25px; }
-.lilac { --icon-fg: var(--lilac); --icon-bg: var(--lilac-bg); }
-.cyan { --icon-fg: var(--cyan); --icon-bg: var(--cyan-bg); }
-.peach { --icon-fg: var(--peach); --icon-bg: var(--peach-bg); }
-.green { --icon-fg: var(--green); --icon-bg: var(--green-bg); }
-.rose { --icon-fg: var(--rose); --icon-bg: var(--rose-bg); }
-.project h3 { font-size: 19px; line-height: 1.2; letter-spacing: -.035em; }
+.project-icon { display: grid; place-items: center; flex: none; width: 48px; height: 48px; border-radius: 13px; color: var(--icon-fg); background: var(--icon-bg); }
+.project-icon svg { width: 27px; height: 27px; }
+.category-voice { --icon-fg: var(--lilac); --icon-bg: var(--lilac-bg); }
+.category-control { --icon-fg: var(--cyan); --icon-bg: var(--cyan-bg); }
+.category-packages { --icon-fg: var(--peach); --icon-bg: var(--peach-bg); }
+.category-music { --icon-fg: var(--green); --icon-bg: var(--green-bg); }
+.project h3 { overflow-wrap: anywhere; font-size: 19px; line-height: 1.2; letter-spacing: -.035em; }
 .project-labels { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin-top: 4px; }
 .yam-badge { display: inline-block; padding: 0 4px; border-radius: 4px; background: var(--lilac-bg); color: var(--lilac); font-size: 11px; font-weight: 650; }
 .star { display: inline-flex; position: relative; z-index: 2; flex: none; align-items: center; justify-content: center; gap: 4px; min-width: 44px; min-height: 44px; margin-left: auto; padding-inline: 8px; border-radius: 8px; font-size: 13px; color: var(--violet); white-space: nowrap; }
@@ -127,7 +127,7 @@ h1 { font-size: clamp(36px, 4.7vw, 66px); line-height: .99; font-weight: 770; le
 .detail-button svg { width: 15px; height: 15px; }
 .detail-button::after { position: absolute; inset: 0; z-index: 1; border-radius: 13px; content: ""; }
 .detail-button:focus-visible::after { outline: 2px solid var(--violet); outline-offset: 3px; }
-.project-actions .repo-link { position: relative; z-index: 2; }
+.project-actions .repo-link { position: relative; z-index: 2; min-height: 44px; margin-block: -8px; }
 .detail-button:hover, .repo-link:hover, .proof:hover { text-decoration: underline; text-underline-offset: 3px; }
 .repo-link { display: inline-flex; align-items: center; gap: 4px; color: var(--text); font-size: 13px; }
 .empty { grid-column: 1 / -1; padding: 44px 20px; border: 1px solid var(--border); border-radius: 13px; text-align: center; }
@@ -139,12 +139,16 @@ h1 { font-size: clamp(36px, 4.7vw, 66px); line-height: .99; font-weight: 770; le
 
 dialog { color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 0; width: min(680px, calc(100% - 28px)); max-height: min(86vh, 760px); }
 dialog::backdrop { background: var(--overlay); }
-.dialog-inner { position: relative; padding: 24px; }
-.dialog-close { display: flex; justify-content: flex-end; position: sticky; z-index: 1; top: 12px; height: 0; }
-.icon-button { display: grid; place-items: center; width: 38px; height: 38px; padding: 0; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-raised); font-size: 25px; line-height: 1; }
+.dialog-inner { position: relative; padding: 0 24px 24px; }
+.dialog-close { margin-left: auto; }
+.icon-button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-raised); font-size: 25px; line-height: 1; }
 .icon-button:hover { background: var(--hover); }
-.detail-top { padding-right: 44px; }
-.detail-top h2 { font-size: clamp(21px, 5vw, 30px); line-height: 1.15; letter-spacing: -.04em; }
+.detail-top { padding-block: 18px; background: var(--surface); border-bottom: 1px solid var(--border); }
+@media (min-height: 580px) {
+  dialog { scroll-padding-top: 140px; }
+  .detail-top { position: sticky; top: 0; z-index: 3; }
+}
+.detail-top h2 { overflow-wrap: anywhere; font-size: clamp(21px, 5vw, 30px); line-height: 1.15; letter-spacing: -.04em; }
 .detail-intro { margin-top: 20px; font-size: clamp(20px, 4.6vw, 27px); font-weight: 650; line-height: 1.24; letter-spacing: -.025em; }
 .requirements { display: grid; gap: 4px; margin-top: 16px; color: var(--muted); font-size: 14px; }
 .requirements strong { color: var(--text); font-size: 13px; }
@@ -156,13 +160,18 @@ dialog::backdrop { background: var(--overlay); }
 .detail-actions .star-count { padding-left: 8px; border-left: 1px solid var(--border); font-weight: 500; }
 .detail-section-title { margin-top: 20px; font-size: 16px; }
 .release-info { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin-top: 8px; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
-.project .release-info { margin-top: 0; margin-bottom: 12px; }
+.project .release-info { margin-top: auto; margin-bottom: 12px; }
+.project .release-info + .project-actions { margin-top: 0; }
 .release-info strong, .release-link { color: var(--violet); font-weight: 650; }
 .release-link:hover { text-decoration: underline; }
 .release-link svg { width: 13px; height: 13px; margin-left: 4px; vertical-align: middle; }
 .yam-install .compatibility-note { margin-top: 4px; }
+.yam-package { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin-top: 12px; font-size: 14px; }
+.yam-model { min-height: 44px; min-width: 180px; padding: 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-raised); cursor: pointer; }
+.yam-package .proof { min-height: 44px; display: inline-flex; gap: 5px; align-items: center; margin: 0; font-size: 14px; }
+.yam-package svg { width: 15px; height: 15px; }
 .yam-command { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 8px; padding: 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--background); }
-.yam-command pre { flex: 1 1 250px; min-width: 0; margin: 0; padding: 4px; font: 13px/1.5 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.yam-command pre { min-width: 0; flex: 1 1 250px; min-width: 0; margin: 0; padding: 4px; font: 13px/1.5 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
 .yam-copy { min-height: 44px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-raised); color: var(--violet); font-size: 13px; font-weight: 650; }
 .yam-copy:hover { background: var(--hover); }
 .yam-install-footer { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
@@ -212,9 +221,13 @@ dialog::backdrop { background: var(--overlay); }
   .project-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .project { min-height: 0; padding: 16px; }
   .sort-note { font-size: 12px; }
-  .dialog-inner { padding: 20px; }
+  .dialog-inner { padding: 0 20px 20px; }
+  .detail-top { gap: 10px; padding-block: 12px; }
+  .detail-actions { gap: 8px; }
+  .yam-model { width: 100%; font-size: 16px; }
+  .filter input { font-size: 16px; }
+  .result-bar { flex-wrap: wrap; gap: 4px 10px; padding-block: 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
-.slider-dot { fill: var(--icon-bg); }

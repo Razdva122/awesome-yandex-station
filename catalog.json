@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-12",
+  "checkedAt": "2026-12-22",
   "models": {
     "station1": "Станция 1",
     "station2": "Станция 2",
@@ -22,64 +22,69 @@
   },
   "projects": [
     {
-      "name": "OpenStation Max", "icon": "open-station", "accent": "peach", "category": "voice", "stars": 104,
+      "name": "OpenStation Max", "icon": "open-station", "category": "voice", "stars": 104,
       "repo": "https://github.com/Olegu621/OPENSTATION",
-      "description": "Альтернативная прошивка для Макс: AI-ассистенты, музыка, ТВ-приложения и пульт на телефоне.",
-      "requirements": "Станция Макс совместимой ревизии и установка прошивки по инструкции проекта. Для AI нужны аккаунт или ключ выбранного сервиса. Поддержка экспериментальная: подтверждения относятся к отдельным функциям и версиям, полного аппаратного прогона последнего релиза по всем ревизиям нет.",
+      "screenshot": {
+        "file": "assets/screenshots/openstation-max.png",
+        "alt": "Экран OpenStation Max на телевизоре: голосовой ассистент и разделы музыки и настроек Станции",
+        "source": "https://github.com/Olegu621/OPENSTATION/blob/main/docs/images/01_home_orb_ready.png",
+        "width": 1920,
+        "height": 1080
+      },
+      "description": "Прошивка для Макс с выбором ИИ-ассистента, музыкой, ТВ-приложениями и пультом на телефоне.",
+      "requirements": "Сверьте ревизию Макс с инструкцией автора. Для ИИ понадобится аккаунт или ключ выбранного сервиса. Поддержка экспериментальная. Отчёты охватывают отдельные функции и версии прошивки.",
       "features": [
-        "Голосовые диалоги с Gemini, ChatGPT и другими AI-сервисами",
-        "Музыкальные сервисы и приложения на подключённом телевизоре",
-        "Веб-панель и Android-пульт для настройки и управления",
-        "Интеграции Home Assistant и Zigbee на совместимом оборудовании"
+        "Разговоры с Gemini, ChatGPT и другими ассистентами",
+        "Яндекс Музыка, Spotify, SoundCloud и приложения на телевизоре",
+        "Пульт для Android и веб-панель с настройками Станции",
+        "Home Assistant и Zigbee на совместимых ревизиях"
       ],
       "compatibility": [
-        {"model":"max","variant":"YNDX-0008","status":"experimental","firmware":"OpenStation 1.6.49–1.6.55 / исправления 1.6.59 и 1.6.75","note":"На физической колонке пользователь подтвердил исправление масштабирования видео. В отчёте #14 не работал микрофон; автор сообщил об исправлении в 1.6.59, повторного подтверждения пользователя нет. Полная работа последнего релиза на этой ревизии не подтверждена.","source":"https://github.com/Olegu621/OPENSTATION/issues/21"},
-        {"model":"max","variant":"YNDX-00052, rev. 4","status":"experimental","firmware":"OpenStation 2.0.9–2.0.15","note":"Пользователь проверил сопряжение Zigbee-кнопки Aqara T1 и после доработок в 2.0.15 подтвердил работу. Это проверка конкретной интеграции; полный прогон голоса, музыки и ТВ в отчёте отсутствует.","source":"https://github.com/Olegu621/OPENSTATION/issues/31"},
-        {"model":"max","variant":"YNDX-00053, rev. 5","status":"experimental","firmware":"OpenStation 2.0.19–2.0.21","note":"Автор адаптации проверял микрофоны, голосовую активацию и пульт на колонке с патчем к 2.0.19. На 2.0.20 пользователь сообщил об ухудшении распознавания. Исправления включены в 2.0.21; отдельный полный аппаратный прогон 2.0.26 не найден.","source":"https://github.com/Olegu621/OPENSTATION/issues/34"}
+        {"model":"max","variant":"YNDX-0008","status":"experimental","firmware":"OpenStation 1.6.49–1.6.55 / исправления 1.6.59 и 1.6.75","note":"Пользователь подтвердил исправление масштаба видео. Автор сообщил об исправлении микрофона в 1.6.59. Повторной проверки микрофона в отчёте № 14 нет.","source":"https://github.com/Olegu621/OPENSTATION/issues/21"},
+        {"model":"max","variant":"YNDX-00052, rev. 4","status":"experimental","firmware":"OpenStation 2.0.9–2.0.15","note":"Пользователь подтвердил работу Zigbee-кнопки Aqara T1 в 2.0.15. Голос, музыку и ТВ в этом отчёте не проверяли.","source":"https://github.com/Olegu621/OPENSTATION/issues/31"},
+        {"model":"max","variant":"YNDX-00053, rev. 5","status":"experimental","firmware":"OpenStation 2.0.19–2.0.21","note":"На 2.0.19 с патчем проверены микрофоны, голосовая активация и пульт. На 2.0.20 распознавание ухудшилось. Исправление вошло в 2.0.21, полной повторной проверки нет.","source":"https://github.com/Olegu621/OPENSTATION/issues/34"}
       ]
     },
     {
-      "name": "Music Assistant для Станций", "icon": "music-library", "accent": "lilac", "category": "music", "stars": 11,
+      "name": "Music Assistant для Станций", "icon": "music-library", "category": "music", "stars": 11,
       "repo": "https://github.com/trudenboy/ma-provider-yandex-station",
-      "description": "Слушайте медиатеку Music Assistant на Станции и управляйте музыкой из одного приложения.",
-      "requirements": "Сервер Music Assistant 2.11.0 или новее, аккаунт Яндекса и Станция в той же локальной сети. Провайдер входит в Music Assistant с версии 2.10.0. Добавляется через настройки провайдеров; root на колонке не требуется.",
+      "screenshot": {
+        "file": "assets/screenshots/music-assistant-station.png",
+        "alt": "Страница настройки провайдера Yandex Station в Music Assistant из документации проекта",
+        "source": "https://github.com/trudenboy/ma-provider-yandex-station/blob/dev/yandex-station-provider-setup.png",
+        "width": 1200,
+        "height": 692
+      },
+      "description": "Слушайте медиатеку Music Assistant на Станции без root и управляйте очередью из приложения.",
+      "requirements": "Music Assistant 2.11.0 или новее, аккаунт Яндекса и Станция в одной сети с сервером. Провайдер входит в Music Assistant с версии 2.10.0. Выберите его в настройках провайдеров.",
       "features": [
-        "Музыка из подключённых к Music Assistant источников передаётся на Станцию по локальной сети",
-        "Автоматическое обнаружение колонок и отображение состояния плеера",
-        "Управление очередью, громкостью и воспроизведением из Music Assistant",
-        "Голосовые объявления через Алису"
+        "Автоматический поиск колонок и передача музыки по локальной сети",
+        "Воспроизведение WAV, FLAC, MP3 и AAC, управление громкостью и перемоткой",
+        "Голосовые объявления через Алису",
+        "Пауза останавливает поток. При продолжении очередь стартует с прежнего места. Голосовые «дальше» и «назад» не переключают очередь Music Assistant"
       ],
       "compatibility": [
-        {"model":"mini2","status":"tested","note":"Автор опубликовал журналы сравнительных запусков WAV и FLAC и повторную проверку воспроизведения более 10 минут с подтверждением пользователя. Точная прошивка не указана. Пауза останавливает поток; продолжение восстанавливает очередь с прежней позиции. Голосовые «дальше» и «назад» не переключают очередь Music Assistant. Универсальность результата для других моделей не проверена.","source":"https://github.com/trudenboy/ma-provider-yandex-station/blob/dev/docs/reviews/2026-10-03-wav-latency-test.md"}
+        {"model":"mini2","status":"tested","note":"В отчёте есть сравнение WAV и FLAC и повторная проверка воспроизведения дольше 10 минут. Автор заявляет поддержку других Станций с Алисой, но здесь подтверждена только Мини 2.","source":"https://github.com/trudenboy/ma-provider-yandex-station/blob/dev/docs/reviews/2026-10-03-wav-latency-test.md"}
       ]
     },
     {
-      "name": "Station Wi-Fi Pairing", "icon": "wifi", "accent": "cyan", "category": "control", "stars": 2,
+      "name": "Station Wi-Fi Pairing", "icon": "wifi", "category": "control", "stars": 2,
       "repo": "https://github.com/Roboct424/ya-station-wifi-pairing",
       "description": "Подключайте Станцию к Wi-Fi звуковым сигналом с телефона или компьютера.",
-      "requirements": "Колонка в режиме настройки, имя сети и пароль, телефон или компьютер с динамиком. Root и приложение Яндекса для передачи настроек не нужны. Привязка к аккаунту выполняется отдельно. WAV-файл и журнал GUI содержат данные сети — храните их как пароль.",
+      "requirements": "Станция в режиме настройки, имя сети, пароль и устройство с динамиком. Root и приложение Яндекса для передачи настроек не нужны. Привязка к аккаунту выполняется отдельно. WAV-файл и журнал приложения содержат данные сети. Храните их как пароль.",
       "features": [
-        "Передача настроек Wi-Fi локально, без обращения к облаку для генерации звука",
-        "Графическое приложение и CLI для компьютера, Android-приложение и браузерная версия",
-        "Сохранение звукового сигнала в WAV для воспроизведения с другого устройства",
-        "Настройка громкости и повторов, чтобы колонка приняла сигнал",
-        "Для устройств с точкой доступа доступна отдельная настройка по локальной сети"
+        "Передача настроек Wi-Fi звуком за 4,5 секунды без облака",
+        "Приложения для компьютера и Android, браузерная версия и командная строка",
+        "Сохранение сигнала в WAV, настройка громкости и повторов",
+        "Для устройств с собственной точкой доступа есть настройка по локальной сети"
       ],
       "compatibility": [
-        {"model":"mini2","status":"tested","firmware":"0.369.1.46","note":"Автор подтверждает приём настроек звуком по логу колонки. Полный номер сборки не указан. Проверка других моделей в README отсутствует. Работа локального сетевого способа на Мини 2 отдельно не подтверждена.","source":"https://github.com/Roboct424/ya-station-wifi-pairing#проверка"}
+        {"model":"mini2","status":"tested","firmware":"0.369.1.46","note":"Приём звукового сигнала подтверждён журналом колонки. Способ через точку доступа на Мини 2 отдельно не проверяли.","source":"https://github.com/Roboct424/ya-station-wifi-pairing#проверка"}
       ]
     },
     {
-      "name": "YaJarvis", "icon": "robot", "accent": "peach", "category": "voice", "stars": 73,
+      "name": "YaJarvis", "icon": "robot", "category": "voice", "stars": 145,
       "repo": "https://github.com/newfpv/YaJarvis",
-      "description": "Разговаривайте с AI, слушайте YouTube и управляйте умным домом прямо со Станции.",
-      "requirements": "Root и сетевой ADB. Компьютер нужен для установки. Для AI — аккаунт или ключ выбранного сервиса.",
-      "features": [
-        "Локальное слово активации «Джарвис» и выбор AI-провайдера",
-        "Музыка с YouTube и интеграции умного дома через плагины",
-        "Веб-панель, несколько ассистентов и плагины на Lua и Rust",
-        "Работа на колонке рядом со штатной Алисой"
-      ],
       "screenshot": {
         "file": "assets/screenshots/yajarvis.png",
         "alt": "Панель YaJarvis с диалогом, состоянием колонки и музыкальным плеером",
@@ -87,64 +92,80 @@
         "width": 2000,
         "height": 1125
       },
+      "description": "Позовите Джарвиса, включите музыку сразу в нескольких комнатах или дайте команду умному дому.",
+      "requirements": "Linux, root и сетевой ADB. Для установки нужен компьютер в той же сети. Для ИИ может понадобиться аккаунт или ключ провайдера.",
+      "features": [
+        "Своё слово активации, распознавание голоса собеседника и возможность перебить ответ",
+        "Джарвис работает рядом с Алисой или самостоятельно",
+        "Яндекс Музыка и YouTube через плагины, мультирум и стереопары",
+        "Home Assistant, Zigbee на Миди и веб-панель для настройки ассистентов и плагинов"
+      ],
       "compatibility": [
-        {"model":"lite1","status":"tested","note":"Автор подтверждает проверку полного голосового тракта на Лайт первого поколения. Точная прошивка не указана."},
-        {"model":"lite2","status":"experimental","note":"Установщик определяет модель. Работа микрофона и подсветки зависит от прошивки."},
-        {"model":"mini1","status":"experimental"},{"model":"mini2","status":"experimental"},
-        {"model":"mini3","status":"experimental"},{"model":"mini3pro","status":"experimental"},
-        {"model":"midi","variant":"Cucumber","status":"experimental"},
-        {"model":"station2","status":"experimental"},{"model":"station3","status":"experimental"},
-        {"model":"street","status":"experimental"}
+        {"model":"lite1","status":"tested","note":"Автор подтвердил работу голосового режима на Лайт первого поколения.","source":"https://github.com/newfpv/YaJarvis/blob/58707f9fc14dab8cd322ebddd469b41a45314e35/README.md"},
+        {"model":"lite2","status":"declared","note":"Установщик определяет модель. Работа микрофона и подсветки зависит от прошивки.","source":"https://docs.neewfpv.com/yajarvis/models/"},
+        {"model":"mini1","status":"declared","source":"https://docs.neewfpv.com/yajarvis/models/","variant":"YNDX-0004"},
+        {"model":"mini2","status":"tested","source":"https://github.com/newfpv/YaJarvis/issues/127","note":"В YaJarvis 0.10.38 на колонке проверили загрузку плагина YaRTC, настройку в панели и приём звонка."},
+        {"model":"mini3","status":"experimental","source":"https://github.com/newfpv/YaJarvis/issues/128","note":"На изменённой Linux-системе пользователь сообщил о проблеме с кнопкой микрофона после перезагрузки. На заводской конфигурации этот сценарий не проверяли."},
+        {"model":"mini3pro","status":"declared","source":"https://docs.neewfpv.com/yajarvis/models/","note":"Часть функций зависит от режима Алисы. Заряд внешнего аккумулятора виден, если его передаёт прошивка."},
+        {"model":"midi","variant":"Cucumber","status":"declared","source":"https://docs.neewfpv.com/yajarvis/models/"},
+        {"model":"station2","status":"declared","source":"https://docs.neewfpv.com/yajarvis/models/"},
+        {"model":"station3","status":"declared","source":"https://docs.neewfpv.com/yajarvis/models/"},
+        {"model":"street","status":"declared","source":"https://docs.neewfpv.com/yajarvis/models/","note":"Адрес панели и порт смотрите в установщике."}
       ]
     },
     {
-      "name": "YAM", "icon": "box", "accent": "lilac", "category": "packages", "stars": 175,
+      "name": "YAM", "icon": "package-download", "category": "packages", "stars": 194,
       "repo": "https://github.com/nyakokitsu/yam",
-      "description": "Устанавливайте программы прямо на Станцию.",
-      "requirements": "Сборка под платформу колонки.",
+      "description": "Находите, устанавливайте и обновляйте пакеты прямо на Станции.",
+      "requirements": "Для установки нужен доступ к колонке по ADB. Для поиска и установки по имени подключите реестр. Профиль платформы определяет формат пакета и сам по себе не подтверждает автозапуск.",
       "features": [
-        "Поиск программ в реестрах",
-        "Установка и обновление пакетов .yampkg",
-        "Подбор сборки под модель колонки"
+        "Выбор сборки под модель Станции",
+        "Установка из реестра или из скачанного файла .yampkg",
+        "Проверка, обновление и удаление пакетов",
+        "Плагины Lua в YAM v2 запускает отдельный пакет Luna"
       ],
       "compatibility": [
-        {"model":"station1","status":"declared"},{"model":"station2","status":"declared"},{"model":"station3","status":"declared"},
-        {"model":"lite1","status":"declared"},{"model":"lite2","status":"declared"},
-        {"model":"mini1","status":"declared"},{"model":"mini2","status":"declared"},{"model":"mini3","status":"declared"},{"model":"mini3pro","status":"declared"},
-        {"model":"midi","status":"declared"},{"model":"max","status":"declared"},{"model":"street","status":"declared"}
+        {"model":"station1","status":"declared","variant":"yandexstation","source":"https://github.com/nyakokitsu/yam/blob/main/docs/PLATFORMS.md"},
+        {"model":"station2","status":"declared","variant":"yandexmidi","source":"https://github.com/nyakokitsu/yam/blob/main/docs/PLATFORMS.md","note":"Профиль может потребоваться выбрать вручную."},
+        {"model":"station3","status":"declared","variant":"orion","source":"https://github.com/nyakokitsu/yam/blob/main/docs/PLATFORMS.md"},
+        {"model":"lite1","status":"declared","variant":"yandexmicro","source":"https://github.com/nyakokitsu/yam/blob/main/docs/PLATFORMS.md","note":"Установщик настраивает обновление пакетов при загрузке."},
+        {"model":"lite2","status":"declared","variant":"plum","source":"https://github.com/nyakokitsu/yam/blob/main/docs/PLATFORMS.md"},
+        {"model":"mini1","status":"declared","variant":"yandexmini","source":"https://github.com/nyakokitsu/yam/blob/main/docs/PLATFORMS.md"},
+        {"model":"mini2","status":"declared","variant":"yandexmini_2","source":"https://github.com/nyakokitsu/yam/blob/main/docs/PLATFORMS.md"},
+        {"model":"mini3","status":"declared","variant":"bergamot","source":"https://github.com/nyakokitsu/yam/blob/main/docs/PLATFORMS.md"},
+        {"model":"mini3pro","status":"declared","variant":"pickle","source":"https://github.com/nyakokitsu/yam/blob/main/docs/PLATFORMS.md"},
+        {"model":"midi","status":"declared","variant":"cucumber","source":"https://github.com/nyakokitsu/yam/blob/main/docs/PLATFORMS.md"},
+        {"model":"max","status":"declared","variant":"yandexstation_2","source":"https://github.com/nyakokitsu/yam/blob/main/docs/PLATFORMS.md"},
+        {"model":"street","status":"declared","variant":"mango","source":"https://github.com/nyakokitsu/yam/blob/main/docs/PLATFORMS.md"}
       ]
     },
     {
-      "name": "Pulsar", "icon": "wave", "accent": "cyan", "category": "voice", "stars": 107,
+      "name": "Pulsar", "icon": "smart-home", "category": "voice", "stars": 151,
       "repo": "https://github.com/Morvex885/pulsar",
-      "description": "Управляйте умным домом голосом через Home Assistant.",
-      "requirements": "Home Assistant для голосовых команд, Music Assistant для воспроизведения музыки.",
+      "description": "Управляйте домом голосом через Home Assistant и слушайте музыку без облака Яндекса.",
+      "requirements": "Pulsar заменяет штатные службы Яндекса. Нужны root по ADB, компьютер для установки и Home Assistant 2025.x или новее с ESPHome и настроенным Assist.",
       "features": [
-        "Голосовые команды через ESPHome Native API",
-        "Музыка из Music Assistant через Sendspin",
-        "Работа без облака Яндекса"
+        "Голосовые команды, таймеры и локальные фразы",
+        "Музыка из Music Assistant через Sendspin и звук с телефона по Bluetooth",
+        "Подсветка, часы, кнопки и датчики в автоматизациях Home Assistant",
+        "На Миди можно подключать Zigbee-устройства"
       ],
       "compatibility": [
-        {"model":"midi","status":"tested","firmware":"0.351.1.6.4197281754.20260528.142","note":"Проверил автор."},
-        {"model":"lite2","variant":"Plum","status":"tested","firmware":"0.369.1.46.4778258659.20261013.133","note":"Проверил автор."},
-        {"model":"lite2","variant":"Prune","status":"tested","firmware":"0.369.1.50.4794654278.20261021.133","note":"Отчёт участника проекта."},
-        {"model":"mini1","variant":"axg_s420_v03","status":"tested","firmware":"1.369.4.24.4711907614.20260928","note":"Отчёт участника проекта."},
-        {"model":"mini2","status":"tested","firmware":"0.369.1.46.4778262943.20261013.299","note":"Отчёт участника проекта."},
-        {"model":"mini3","status":"tested","firmware":"0.369.1.50.4794652521.20261021.117","note":"Отчёт участника проекта."},
-        {"model":"mini3pro","status":"tested","note":"Отчёт участника проекта."},
-        {"model":"station2","status":"tested","firmware":"0.369.1.46.4793639783.20261020.295","note":"Отчёт участника проекта."}
+        {"model":"midi","status":"tested","firmware":"0.351.1.6.4197281754.20260528.142","note":"Проверил автор.","source":"https://github.com/Morvex885/pulsar#модели-особенности"},
+        {"model":"lite2","variant":"Plum","status":"tested","firmware":"0.369.1.46.4778258659.20261013.133","note":"Проверил автор.","source":"https://github.com/Morvex885/pulsar#модели-особенности"},
+        {"model":"lite1","status":"experimental","variant":"station-micro","firmware":"0.369.1.46.4778262442.20261013.297","source":"https://github.com/Morvex885/pulsar/pull/84","note":"Кольцо состоит из трёх зон. Кнопка микрофона программно отключает и включает микрофоны."},
+        {"model":"lite2","variant":"Prune","status":"experimental","firmware":"0.369.1.50.4794654278.20261021.133","note":"Профиль без часов и датчика освещённости. Данные предоставил участник проекта.","source":"https://github.com/Morvex885/pulsar/issues/57"},
+        {"model":"mini1","variant":"axg_s420_v03","status":"tested","firmware":"1.369.4.24.4711907614.20260928","note":"Отчёт участника проекта.","source":"https://github.com/Morvex885/pulsar/pull/35"},
+        {"model":"mini2","status":"experimental","firmware":"0.369.1.46.4778262943.20261013.299","note":"На ранней версии проверили голос, воспроизведение и отключение микрофонов. Часы и датчик освещённости есть не на всех ревизиях.","source":"https://github.com/Morvex885/pulsar/pull/9","variant":"предположительно без часов"},
+        {"model":"mini3","status":"experimental","firmware":"0.369.1.50.4794652521.20261021.117","note":"Датчик освещённости доступен. Часы работают, если при запуске обнаружена панель.","source":"https://github.com/Morvex885/pulsar/pull/30"},
+        {"model":"mini3pro","status":"experimental","note":"Есть управление кольцом и часами. Zigbee не используется, автозапуск сохраняется не на всех прошивках.","source":"https://github.com/Morvex885/pulsar/pull/52"},
+        {"model":"station2","status":"experimental","firmware":"0.369.1.46.4793639783.20261020.295","note":"Для LED-панели есть отдельные эффекты. Zigbee на этой модели не поддерживается.","source":"https://github.com/Morvex885/pulsar/pull/58"},
+        {"model":"mini2","status":"experimental","variant":"с часами","firmware":"0.372.1.8.4790679165.20261019.302","note":"Владелец проверил показания датчика освещённости. Автор добавил поддержку автояркости в версии 0.5.2.","source":"https://github.com/Morvex885/pulsar/issues/38#issuecomment-6478858691"}
       ]
     },
     {
-      "name": "yapanel-web", "icon": "panel", "accent": "peach", "category": "control", "stars": 91,
+      "name": "yapanel-web", "icon": "panel", "category": "control", "stars": 107,
       "repo": "https://github.com/dimap/yapanel-web",
-      "description": "Управляйте Станцией из браузера.",
-      "requirements": "Root-доступ по ADB. Набор функций зависит от профиля устройства.",
-      "features": [
-        "Плеер и Bluetooth",
-        "Цвет подсветки и системные звуки",
-        "Будильники и сценарии на поддерживаемых моделях"
-      ],
       "screenshot": {
         "file": "assets/screenshots/yapanel-web.jpg",
         "alt": "Обзор Станции в тёмной теме yapanel-web",
@@ -152,154 +173,219 @@
         "width": 1500,
         "height": 761
       },
-      "compatibility": [
-        {"model":"lite2","variant":"Plum","status":"tested","note":"Основной профиль. Есть проверка на колонке."},
-        {"model":"lite2","variant":"Prune / без часов","status":"tested","note":"Проверены чтение и кольцо подсветки."},
-        {"model":"lite1","status":"tested","note":"Проверены кольцо, будильник, автозапуск и замена звуков.","source":"https://github.com/dimap/yapanel-web/pull/6"},
-        {"model":"mini2","variant":"с часами","status":"tested","firmware":"0.369","note":"Проверены дисплей, RGB и откат."},
-        {"model":"mini2","variant":"без часов","status":"tested","note":"Проверены чтение и кольцо подсветки."},
-        {"model":"mini3","status":"declared","note":"Для этой модели есть отдельный профиль."},
-        {"model":"mini3pro","status":"declared","note":"Для этой модели есть отдельный профиль."},
-        {"model":"station2","status":"declared","note":"Для этой модели есть отдельный профиль."},
-        {"model":"midi","status":"experimental","firmware":"factory-9","note":"Часть функций проверена. Постоянные режимы часов ещё на проверке."}
-      ]
-    },
-    {
-      "name": "Spotiya", "icon": "stream", "accent": "green", "category": "music", "stars": 59,
-      "repo": "https://github.com/klockky/spotiya",
-      "description": "Выбирайте Станцию в Spotify и включайте музыку с телефона.",
-      "requirements": "Spotify Premium.",
+      "description": "Управляйте несколькими Станциями, меняйте подсветку и системные звуки в одной веб-панели.",
+      "requirements": "Нужен root по ADB. Панель запускается на компьютере с Python 3.9+ или из готового комплекта для Windows. Возможности зависят от профиля колонки.",
       "features": [
-        "Spotify Connect",
-        "Голосовой поиск через Soloist на совместимой модели",
-        "Управление плеером из терминала"
+        "Плеер, Bluetooth и управление несколькими колонками",
+        "Редактор подсветки, системных звуков и анимаций часов",
+        "Будильники, сценарии и управление пакетами YAM",
+        "Своя нейросеть рядом с Алисой. Распознавание речи по-прежнему проходит через Яндекс"
       ],
       "compatibility": [
-        {"model":"mini1","status":"declared","note":"Для Мини 1 есть сборка. Голосовой модуль Soloist на ней ещё не проверен."},
-        {"model":"mini2","status":"tested","note":"Проверены быстрый способ установки и голосовой модуль Soloist."}
+        {"model":"lite2","variant":"Plum","status":"tested","note":"Основной профиль. Есть проверка на колонке.","source":"https://github.com/dimap/yapanel-web#другие-модели-и-несколько-колонок"},
+        {"model":"lite2","variant":"Prune / без часов","status":"tested","note":"Проверены чтение и кольцо подсветки.","source":"https://github.com/dimap/yapanel-web#другие-модели-и-несколько-колонок"},
+        {"model":"lite1","status":"tested","note":"Проверены кольцо, будильник, автозапуск и замена звуков.","source":"https://github.com/dimap/yapanel-web/pull/6"},
+        {"model":"mini2","variant":"с часами","status":"tested","firmware":"0.369.1.46.4793643989.20261020.299","note":"Проверены часы, RGB-подсветка, громкость и откат настроек. Срабатывание будильника без панели не проверяли.","source":"https://github.com/dimap/yapanel-web/blob/main/docs/support/mini2.md"},
+        {"model":"mini2","variant":"без часов","status":"tested","note":"Проверены чтение и кольцо подсветки.","source":"https://github.com/dimap/yapanel-web#другие-модели-и-несколько-колонок"},
+        {"model":"mini3","status":"experimental","note":"Есть профиль только для чтения. Запись отключена, аппаратной проверки нет.","source":"https://github.com/dimap/yapanel-web#другие-модели-и-несколько-колонок"},
+        {"model":"mini3pro","status":"tested","note":"Проверены чтение данных, часы и кольцо. Будильник и сценарии запуска отключены.","source":"https://github.com/dimap/yapanel-web#другие-модели-и-несколько-колонок"},
+        {"model":"station2","status":"tested","note":"Проверены чтение данных и LED-панель. Будильник и сценарии запуска отключены.","source":"https://github.com/dimap/yapanel-web#другие-модели-и-несколько-колонок"},
+        {"model":"midi","status":"experimental","firmware":"factory-9","note":"Проверены громкость, речь, плеер, файлы и подсветка. Постоянные режимы часов ещё на проверке.","source":"https://github.com/dimap/yapanel-web/blob/main/docs/support/midi.md","variant":"Cucumber"}
       ]
     },
     {
-      "name": "Soloist", "icon": "equalizer", "accent": "green", "category": "music", "stars": 21,
-      "repo": "https://github.com/Horohi/soloist-station-lite",
-      "description": "Слушайте Spotify через Connect и ищите музыку голосом Алисы.",
-      "requirements": "Станция с root и 64-битным Linux.",
+      "name": "Spotiya", "icon": "phone-speaker", "category": "music", "stars": 62,
+      "repo": "https://github.com/klockky/spotiya",
+      "description": "Выбирайте Станцию в Spotify Connect и управляйте музыкой с телефона или кнопками колонки.",
+      "requirements": "Root и Spotify Premium. Для движка Spotify Soloist нужны отдельное дополнение и личный ключ Soloist API.",
       "features": [
-        "Поиск треков, исполнителей и альбомов голосом",
-        "Управление воспроизведением и громкостью кнопками Станции",
-        "Подсветка в такт музыке"
+        "Воспроизведение из приложения Spotify",
+        "Голосовые команды для паузы и смены трека. В режиме Soloist поиск музыки голосом пока недоступен",
+        "Меню плеера в терминале, кнопки и визуализация музыки на дисплее Мини 2"
+      ],
+      "compatibility": [
+        {"model":"mini1","status":"declared","note":"Для Мини 1 есть сборка. Голосовой модуль Soloist на ней ещё не проверен.","variant":"YNDX-0004"},
+        {"model":"mini2","status":"tested","note":"Проверены подключение, звук, пауза и повторное подключение. Интеграция Soloist экспериментальная."}
+      ]
+    },
+    {
+      "name": "Soloist", "icon": "sing", "category": "music", "stars": 32,
+      "repo": "https://github.com/Horohi/soloist-station-lite",
+      "description": "Просите Алису найти песню в Spotify или переключайте треки на другом устройстве.",
+      "requirements": "Root по ADB, 64-битное ядро Linux, Spotify Premium и ключ Soloist API. Для голосового поиска нужны данные приложения Spotify Developer. Android-версия Макс не поддерживается.",
+      "features": [
+        "Spotify Connect и голосовой поиск треков, альбомов и плейлистов",
+        "Лайки и любимые треки после дополнительной авторизации",
+        "Режим пульта для активного устройства Spotify",
+        "Кнопки и подсветка в такт музыке на совместимых моделях"
       ],
       "yamInstall": {
-        "command": "yam install horohi/soloist",
-        "note": "Нужен YAM v2 с подключённым официальным реестром.",
-        "source": "https://repo.yse.wtf/packages/horohi/soloist"
+        "prefix": "horohi-soloist",
+        "platforms": {
+          "lite1": "yandexmicro",
+          "lite2": "plum",
+          "mini1": "yandexmini",
+          "mini2": "yandexmini_2",
+          "mini3": "bergamot",
+          "mini3pro": "pickle",
+          "midi": "cucumber",
+          "station2": "yandexmidi"
+        },
+        "note": "После установки запустите soloist setup для настройки Spotify. Для Лайт 2 указан профиль Plum.",
+        "source": "https://github.com/Horohi/soloist-station-lite#yam-v2"
       },
       "compatibility": [
-        {"model":"lite1","status":"tested","note":"В релизе v1.3.12 автор описывает проверку голосовых ответов Алисы во время воспроизведения Spotify.","source":"https://github.com/Horohi/soloist-station-lite/releases/tag/v1.3.12"}
+        {"model":"lite1","status":"tested","note":"В релизе v1.3.12 автор описывает проверку голосовых ответов Алисы во время воспроизведения Spotify.","source":"https://github.com/Horohi/soloist-station-lite/releases/tag/v1.3.12"},
+        {"model":"lite2","status":"tested","variant":"Plum","firmware":"0.372.1.21.4818286074.20261030.136","note":"На 1.6.1 владелец подтвердил нормальную скорость воспроизведения после настройки ALSA. Исправление включено в 1.6.2.","source":"https://github.com/Horohi/soloist-station-lite/issues/42"},
+        {"model":"mini2","status":"tested","note":"Участник проверил авторизацию и работу с любимыми треками в своей сборке.","source":"https://github.com/Horohi/soloist-station-lite/pull/38"},
+        {"model":"station2","status":"tested","note":"Владелец подтвердил появление звука после исправления модуля ALSA.","source":"https://github.com/Horohi/soloist-station-lite/pull/41"},
+        {"model":"mini1","status":"declared","source":"https://github.com/Horohi/soloist-station-lite#поддерживаемые-модели"},
+        {"model":"mini3","status":"declared","source":"https://github.com/Horohi/soloist-station-lite#поддерживаемые-модели"},
+        {"model":"mini3pro","status":"declared","source":"https://github.com/Horohi/soloist-station-lite#поддерживаемые-модели"},
+        {"model":"midi","status":"declared","source":"https://github.com/Horohi/soloist-station-lite#поддерживаемые-модели"}
       ]
     },
     {
-      "name": "Alice × Apple Music", "icon": "music", "accent": "rose", "category": "music", "stars": 0,
+      "name": "Alice × Apple Music", "icon": "album", "category": "music", "stars": 2,
       "repo": "https://github.com/awtainq/Alice-apple-music",
       "description": "Просите Алису найти и включить музыку из Apple Music прямо на Станции.",
-      "requirements": "Подписка Apple Music, Станция с root, Entware с FFmpeg и Luna с поддержкой бинарных плагинов.",
+      "requirements": "Подписка Apple Music, собственный профиль, root, Entware с FFmpeg и Luna с поддержкой бинарных плагинов.",
       "features": [
-        "Голосовой поиск по каталогу и личной медиатеке Apple Music",
-        "Управление очередью и воспроизведением голосом",
-        "Похожие треки после окончания очереди"
+        "Голосовой поиск в каталоге и личной медиатеке",
+        "Очередь и автоматические рекомендации после последнего трека",
+        "Лайки и пропуск нежелательных треков. Оценки хранятся на колонке и не синхронизируются с Apple Music"
       ],
       "yamInstall": {
-        "command": "yam install awtainq/apple-music\nawtainq-apple-music",
-        "note": "Вторая команда импортирует пакет в Luna. Затем добавьте личный профиль и включите сервис по инструкции.",
-        "source": "https://github.com/awtainq/Alice-apple-music#пакет-yam"
+        "prefix": "awtainq-apple-music",
+        "platforms": {
+          "midi": "yandexmidi"
+        },
+        "note": "Сначала сверьте плату в разделе «Модели и прошивки». Автор указывает yandexmidi, а у Миди встречается обозначение Cucumber. Вторая команда импортирует плеер в Luna. После импорта настройте профиль и включите плеер.",
+        "source": "https://github.com/awtainq/Alice-apple-music/releases/tag/v0.3.8",
+        "afterInstall": "awtainq-apple-music"
       },
       "compatibility": [
-        {"model":"midi","status":"tested","note":"Автор проверил работу на Станции Миди с профилем Luna yandexmidi.","source":"https://github.com/awtainq/Alice-apple-music#установка-через-luna"}
+        {"model":"midi","status":"experimental","note":"Автор называет колонку Миди и указывает плату yandex,station-midi. В других проектах это Станция 2. Сверьте плату до установки. В отчёте подтверждены звук и переключение треков, а в 0.3.8 повторно проверили только установку и профиль.","source":"https://github.com/awtainq/Alice-apple-music/blob/main/docs/RUST_VALIDATION.md","variant":"по обозначению автора","firmware":"0.372.1.8.4790676133.20261019.298"}
       ]
     },
     {
-      "name": "soundya", "icon": "cloud", "accent": "peach", "category": "music", "stars": 28,
+      "name": "soundya", "icon": "cloud", "category": "music", "stars": 41,
       "repo": "https://github.com/rodyatotu/soundya",
-      "description": "Включайте треки из SoundCloud голосом.",
-      "features": [
-        "Избранное и плейлисты в браузере",
-        "AirPlay",
-        "Плеер в строке меню macOS"
-      ],
       "screenshot": {
         "file": "assets/screenshots/soundya.jpg",
         "alt": "Четыре экрана мобильной веб-панели soundya",
-        "source": "https://github.com/rodyatotu/soundya/blob/HEAD/docs/showcase.jpg",
+        "source": "https://github.com/rodyatotu/soundya/blob/master/docs/showcase.jpg",
         "width": 1600,
         "height": 900
       },
-      "yamInstall": {
-        "command": "yam install rodyatotu/soundya",
-        "note": "Нужны YAM и Luna. После установки включите пакет в Luna.",
-        "source": "https://github.com/rodyatotu/soundya"
-      },
+      "description": "Включайте SoundCloud голосом и управляйте очередью с телефона или компьютера.",
+      "requirements": "Нужны root по ADB и доступ к SoundCloud. Компьютер требуется только для установки. Используйте установщик для Windows или macOS из GitHub Releases. На дату проверки пакет soundya отсутствовал в реестре YAM.",
+      "features": [
+        "Поиск через Алису, избранное, плейлисты и рекомендации",
+        "Веб-пульт, приложение для Windows и macOS, опциональный AirPlay",
+        "В общей очереди можно слушать ссылки YouTube и YouTube Music. Эта функция экспериментальная"
+      ],
       "compatibility": [
-        {"model":"lite1","status":"declared","note":"README указывает 0.369.1.46 для проверки получения доступа. Версия прошивки для проверки самого плеера не указана."},
-        {"model":"mini1","status":"declared"},{"model":"mini2","status":"declared"},{"model":"station2","status":"declared"}
+        {"model":"lite1","status":"tested","note":"Автор указывает эту версию для Лайт в требованиях к плееру.","firmware":"0.369.1.46","source":"https://github.com/rodyatotu/soundya#что-нужно"},
+        {"model":"mini1","status":"declared"},
+        {"model":"mini2","status":"declared"},
+        {"model":"station2","status":"declared"}
       ]
     },
     {
-      "name": "ytm-alice", "icon": "play", "accent": "rose", "category": "music", "stars": 26,
+      "name": "ytm-alice", "icon": "play-disc", "category": "music", "stars": 40,
       "repo": "https://github.com/SPAWNRYS-ban/ytm-alice",
-      "description": "Слушайте YouTube Music на Станции.",
+      "description": "Ищите музыку на YouTube Music голосом и отправляйте треки на Станцию с телефона.",
+      "requirements": "YAM v2 и доступ к YouTube. Общедоступные треки можно слушать без аккаунта. Для лайков и личных плейлистов нужен вход. Веб-панель доступна в домашней сети без пароля.",
       "features": [
-        "Поиск треков голосом",
+        "Голосовой поиск, очередь, радио и управление кнопкой паузы",
         "Трансляция из YouTube Music по локальной сети",
-        "Управление из браузера или терминала"
+        "Веб-панель, управление из терминала и перезапуск службы после сбоя"
       ],
       "yamInstall": {
-        "command": "yam install --yes ytm-alice-0.7.6-yandexmicro.yampkg",
-        "note": "Пример для Лайт 1. Скачайте пакет для своей модели из релиза. Запуск службы описан в инструкции.",
-        "source": "https://github.com/SPAWNRYS-ban/ytm-alice"
+        "prefix": "ytm-alice",
+        "platforms": {
+          "lite1": "yandexmicro",
+          "lite2": "plum",
+          "mini1": "yandexmini",
+          "mini2": "yandexmini_2",
+          "mini3": "bergamot",
+          "mini3pro": "pickle",
+          "midi": "cucumber",
+          "station2": "yandexstation_2",
+          "station3": "orion",
+          "street": "mango"
+        },
+        "note": "На Лайт 1 и Мини 2 с часами проверены предыдущие версии. Для остальных моделей есть только стендовые тесты. Вторая команда устанавливает службу.",
+        "source": "https://github.com/SPAWNRYS-ban/ytm-alice#установка-на-станцию",
+        "afterInstall": "/data/yam/bin/ytm-alice daemon install"
       },
+      "compatibilityNote": "На стенде Kuyase проверили воспроизведение AAC и перезапуск версии 0.7.5. Синтез речи в эмуляторе подтвердить не удалось.",
       "compatibility": [
         {"model":"lite1","status":"tested","note":"На реальной колонке проверена базовая работа предыдущих версий."},
         {"model":"mini2","variant":"с часами","status":"tested","note":"На реальной колонке проверена базовая работа предыдущих версий."},
-        {"model":"mini2","variant":"без часов","status":"declared","note":"README указывает пакет для обеих версий Мини 2."}
+        {"model":"mini2","status":"emulated","variant":"без часов","source":"https://github.com/SPAWNRYS-ban/ytm-alice/blob/main/docs/KUYASE-MATRIX.md"},
+        {"model":"lite2","status":"emulated","variant":"с часами и без","source":"https://github.com/SPAWNRYS-ban/ytm-alice/blob/main/docs/KUYASE-MATRIX.md"},
+        {"model":"mini1","status":"emulated","note":"Управление кольцом не поддерживается.","source":"https://github.com/SPAWNRYS-ban/ytm-alice/blob/main/docs/KUYASE-MATRIX.md"},
+        {"model":"mini3","status":"emulated","source":"https://github.com/SPAWNRYS-ban/ytm-alice/blob/main/docs/KUYASE-MATRIX.md"},
+        {"model":"mini3pro","status":"emulated","source":"https://github.com/SPAWNRYS-ban/ytm-alice/blob/main/docs/KUYASE-MATRIX.md"},
+        {"model":"midi","status":"emulated","source":"https://github.com/SPAWNRYS-ban/ytm-alice/blob/main/docs/KUYASE-MATRIX.md"},
+        {"model":"station2","status":"emulated","source":"https://github.com/SPAWNRYS-ban/ytm-alice/blob/main/docs/KUYASE-MATRIX.md"},
+        {"model":"station3","status":"emulated","source":"https://github.com/SPAWNRYS-ban/ytm-alice/blob/main/docs/KUYASE-MATRIX.md"},
+        {"model":"street","status":"emulated","source":"https://github.com/SPAWNRYS-ban/ytm-alice/blob/main/docs/KUYASE-MATRIX.md"}
       ]
     },
     {
-      "name": "Luna", "icon": "moon", "accent": "lilac", "category": "packages", "stars": 22,
+      "name": "Luna", "icon": "moon", "category": "packages", "stars": 28,
       "repo": "https://github.com/nyakokitsu/luna",
-      "description": "Запускайте Lua-плагины на Станции.",
-      "requirements": "Распространяется отдельно от YAM v2.",
+      "description": "Запускайте плагины на Станции и управляйте ими из браузера.",
+      "requirements": "Root и подходящая сборка Luna для вашей модели. Можно установить через YAM v2 или с компьютера. Плагину может понадобиться отдельное разрешение на запуск.",
       "features": [
-        "Поддержка совместимых пакетов .yap",
-        "Веб-панель для управления плагинами",
-        "Доступ плагинов к функциям колонки"
+        "Плагины на Lua и бинарные пакеты .yap",
+        "Веб-панель для установки, запуска и настройки плагинов",
+        "Доступ к звуку, кнопкам, дисплею и подсветке с учётом возможностей модели"
       ],
       "yamInstall": {
-        "command": "/data/yam/bin/yam-run install yam/luna",
-        "note": "Нужен YAM с подключённым официальным реестром.",
+        "command": "yam install yam/luna",
+        "note": "Подключите официальный реестр YAM v2. На моделях без автозапуска запустите службу по инструкции для своей платформы.",
         "source": "https://github.com/nyakokitsu/luna#через-yam"
       },
       "compatibility": [
-        {"model":"mini2","status":"tested","firmware":"0.369.1.46.4793643989.20261020.299","note":"На этой прошивке проверено управление громкостью на устройстве."}
+        {"model":"mini2","status":"tested","firmware":"0.369.1.46.4793643989.20261020.299","note":"На этой прошивке проверено управление громкостью на устройстве.","source":"https://github.com/nyakokitsu/luna/blob/main/docs/MINI2_VOLUME_046.md"},
+        {"model":"lite1","status":"tested","variant":"yandexmicro","firmware":"0.369.1.46.4778262442.20261013.297","note":"Проверка громкости на плате station-micro. При воспроизведении AirPlay громкость звука регулирует сам приёмник.","source":"https://github.com/nyakokitsu/luna/blob/main/docs/LITE_VOLUME_297.md"},
+        {"model":"mini3","status":"tested","variant":"Bergamot","firmware":"0.369.1.50.4794652521.20261021.117","note":"Проверено управление штатной громкостью на этой сборке.","source":"https://github.com/nyakokitsu/luna/blob/main/docs/MINI3_NATIVE_VOLUME.md"},
+        {"model":"mini3pro","status":"tested","variant":"Pickle","firmware":"0.369.1.50","note":"Проверка на заводской прошивке без перезагрузки. Автозапуск в этот тест не входил.","source":"https://github.com/nyakokitsu/luna/blob/main/docs/RETAIL_STATION2_PICKLE.md"},
+        {"model":"station2","status":"tested","variant":"Station 2","firmware":"0.369.1.50","note":"Проверка на заводской прошивке без перезагрузки. Автозапуск в этот тест не входил.","source":"https://github.com/nyakokitsu/luna/blob/main/docs/RETAIL_STATION2_PICKLE.md"},
+        {"model":"mini1","status":"declared","variant":"yandexmini","source":"https://github.com/nyakokitsu/luna#станции"},
+        {"model":"lite2","status":"declared","variant":"Plum","source":"https://github.com/nyakokitsu/luna#станции"},
+        {"model":"midi","status":"declared","variant":"Cucumber","source":"https://github.com/nyakokitsu/luna#станции"},
+        {"model":"street","status":"declared","variant":"Mango","source":"https://github.com/nyakokitsu/luna#станции"},
+        {"model":"station3","status":"declared","variant":"Orion","source":"https://github.com/nyakokitsu/luna#станции"}
       ]
     },
     {
-      "name": "ChatGPT Voice", "icon": "mic", "accent": "green", "category": "voice", "stars": 17,
+      "name": "ChatGPT Voice", "icon": "double-chat", "category": "voice", "stars": 20,
       "repo": "https://github.com/hu553in/yandex-station-chatgpt-voice",
-      "description": "Разговаривайте с ChatGPT через Станцию.",
-      "requirements": "Аккаунт ChatGPT.",
+      "description": "Скажите «Яндекс» для разговора с ChatGPT или «Алиса» для штатных команд.",
+      "requirements": "Root по ADB, действующие службы Алисы и аккаунт с доступом к ChatGPT Voice. Действуют лимиты вашего аккаунта. Ключ OpenAI API не требуется.",
+      "features": [
+        "Разные слова активации для двух ассистентов",
+        "Голосовой клиент работает на колонке. После настройки компьютер можно выключить",
+        "Выбор голоса и модели"
+      ],
       "compatibility": [
-        {"model":"mini2","status":"tested","note":"Автор проверял проект только на Мини 2."}
+        {"model":"mini2","status":"tested","note":"Автор проверил клиент только на этой модели и сборке.","variant":"YNDX-00020","firmware":"0.369.1.46.4778262943.20261013.299"}
       ]
     },
     {
-      "name": "Alisa Voice", "icon": "voice-chat", "accent": "lilac", "category": "voice", "stars": 35,
+      "name": "Alisa Voice", "icon": "voice-chat", "category": "voice", "stars": 96,
       "repo": "https://github.com/rison1337/Alisa-ChatGPT-voice-assistant",
-      "description": "Общайтесь с ChatGPT голосом. В нативном режиме клиент работает прямо на Станции.",
-      "requirements": "Аккаунт ChatGPT, root и SSH на Станции. Для браузерного моста нужен постоянно включённый компьютер с Linux.",
+      "description": "Ведите голосовые чаты с ChatGPT и возвращайтесь к Алисе одной командой.",
+      "requirements": "Аккаунт ChatGPT, root и SSH. Нативный режим устанавливается с Windows или Linux и работает на колонке. Для браузерного моста нужен постоянно включённый Linux-компьютер. Мост поддерживается только на Лайт 2 и Мини 2.",
       "features": [
         "Голосовые команды для открытия, смены и закрытия чатов",
-        "Возврат к штатной Алисе после закрытия чата",
-        "Настройка подсветки и индикации на совместимых моделях"
+        "Проверены аккаунты Free и Plus. Ключ OpenAI API не нужен",
+        "Настройка подсветки и анимированные глаза на дисплеях Мини 3 и Миди"
       ],
       "compatibility": [
         {"model":"lite2","variant":"Prune, без часов","status":"tested","note":"Сопровождающий проверил нативный режим и Linux-мост с ChatGPT Free и Plus, обновление и автозапуск после перезагрузки.","source":"https://github.com/rison1337/Alisa-ChatGPT-voice-assistant/blob/main/docs/validation.md"},
@@ -307,93 +393,100 @@
         {"model":"mini2","status":"tested","firmware":"0.369.1.46.4793643989.20261020.299","note":"Автор адаптации проверил нативный режим, Linux-мост, возврат к Алисе и кольцо.","source":"https://github.com/rison1337/Alisa-ChatGPT-voice-assistant/blob/main/docs/mini2.md"},
         {"model":"mini3","status":"tested","firmware":"0.372.1.21.4824610289.20261102.120","note":"Автор адаптации проверил установку из Windows, диалог, дисплей, подсветку и автозапуск.","source":"https://github.com/rison1337/Alisa-ChatGPT-voice-assistant/blob/main/docs/mini3.md"},
         {"model":"station2","status":"tested","firmware":"0.369.1.46.4778263334.20261013.295","note":"Автор адаптации проверил голосовой диалог, команды и автозапуск.","source":"https://github.com/rison1337/Alisa-ChatGPT-voice-assistant/pull/3"},
-        {"model":"midi","status":"experimental","firmware":"0.369.1.46.4778262955.20261013.160","note":"Участник проекта проверил голос, подсветку, часы и автозапуск на одной колонке.","source":"https://github.com/rison1337/Alisa-ChatGPT-voice-assistant/blob/main/docs/station-midi.md"}
+        {"model":"midi","status":"experimental","firmware":"0.369.1.46.4778262955.20261013.160","note":"Участник проекта проверил голос, подсветку, часы и автозапуск на одной колонке.","source":"https://github.com/rison1337/Alisa-ChatGPT-voice-assistant/blob/main/docs/firmware-compatibility.md","variant":"Cucumber"},
+        {"model":"midi","status":"experimental","variant":"Cucumber","firmware":"0.374.1.31.4854528605.20261113.165","note":"На второй колонке пользователь проверил нативный режим, перебивание ответа, переключение Алиса/GPT и автозапуск после отключения питания. Дисплей и подсветку отдельно не проверяли.","source":"https://github.com/rison1337/Alisa-ChatGPT-voice-assistant/pull/19#issuecomment-6894028963"}
       ]
     },
     {
-      "name": "yastationd", "icon": "firmware-chip", "accent": "cyan", "category": "voice", "stars": 6,
+      "name": "yastationd", "icon": "firmware-chip", "category": "voice", "stars": 8,
       "repo": "https://github.com/celebeing/yastationd",
-      "description": "Альтернативная прошивка. Заменяет штатную Алису голосовым агентом Home Assistant.",
-      "requirements": "Home Assistant и SSH-доступ к Станции. Для музыки нужен Music Assistant.",
+      "description": "Замените Алису на Home Assistant Assist и управляйте голосом, музыкой и светом в локальной сети.",
+      "requirements": "Для установки нужен SSH-доступ к Станции. Для голоса нужен Home Assistant с Wyoming, для управления и датчиков — MQTT, для музыки — Music Assistant. Штатный ассистент отключается.",
       "features": [
-        "Локальное голосовое управление через Home Assistant Assist",
-        "Музыка из Music Assistant",
-        "Управление дисплеем, подсветкой и кнопками Станции"
+        "Голосовые команды без доступа колонки в интернет",
+        "Музыка через Sendspin, громкость и управление кнопками",
+        "Часы, анимации, бегущая строка и подсветка в автоматизациях",
+        "Веб-панель и связь между колонками на совместимых моделях"
       ],
       "compatibility": [
-        {"model":"mini3","status":"tested","note":"По данным проекта, две колонки используются ежедневно.","source":"https://github.com/celebeing/yastationd/blob/main/docs/boards/README.md"},
-        {"model":"mini3pro","status":"tested","note":"Авторы подтверждают проверку на физической колонке.","source":"https://github.com/celebeing/yastationd/blob/main/docs/boards/README.md"},
-        {"model":"station3","status":"tested","note":"На колонке проверены голос, воспроизведение, громкость, кнопки, подсветка и дисплей. Домофон ещё не проверен.","source":"https://github.com/celebeing/yastationd/blob/main/docs/boards/orion.md"}
+        {"model":"mini3","status":"tested","note":"По данным проекта, две колонки используются ежедневно.","source":"https://github.com/celebeing/yastationd/blob/main/docs/boards/README.md","variant":"Bergamot"},
+        {"model":"mini3pro","status":"tested","note":"Авторы подтверждают проверку на физической колонке.","source":"https://github.com/celebeing/yastationd/blob/main/docs/boards/README.md","variant":"Pickle"},
+        {"model":"station3","status":"tested","note":"Проверены голос, воспроизведение, громкость, кнопки, подсветка и экран. Связь между колонками на этой плате пока не проверяли.","source":"https://github.com/celebeing/yastationd/blob/main/docs/boards/orion.md","variant":"Orion"}
       ]
     },
     {
-      "name": "Alice Control Center", "icon": "sliders", "accent": "cyan", "category": "control", "stars": 13,
+      "name": "Alice Control Center", "icon": "light-controls", "category": "control", "stars": 14,
       "repo": "https://github.com/chrometechhype/alice-control-center",
-      "description": "Настраивайте подсветку и звуки Станции из браузера.",
-      "requirements": "SSH-доступ к колонке, компьютер с Node.js.",
+      "description": "Настройте свет, звуки и сценарии Станции с компьютера или телефона.",
+      "requirements": "Компьютер с Node.js 20+ и npm, root по SSH и общая локальная сеть. Панель работает на компьютере. Поддержка Bluetooth и подсветки зависит от прошивки.",
       "features": [
-        "Управление Bluetooth",
-        "Замена системных звуков",
-        "Резервные копии"
+        "Редактор подсветки и системных звуков",
+        "Управление Wi-Fi и Bluetooth, мониторинг температуры и памяти",
+        "Сценарии по событиям, работа с файлами и резервные копии"
       ],
       "compatibility": [
         {"model":"lite2","variant":"Prune EVT2","status":"tested","firmware":"0.372.1.13","note":"Проверен полный набор функций."},
-        {"model":"lite1","status":"declared"},{"model":"mini1","status":"declared"},
-        {"model":"mini3","status":"declared"},{"model":"mini3pro","status":"declared"}
+        {"model":"lite1","status":"declared"},
+        {"model":"mini1","status":"declared"},
+        {"model":"mini3","status":"declared"},
+        {"model":"mini3pro","status":"declared"},
+        {"model":"mini2","status":"declared","variant":"с часами","note":"В списке автора указана «Мини с часами». Полная проверка функций есть только для Лайт 2.","source":"https://github.com/chrometechhype/alice-control-center#поддерживаемые-станции"}
       ]
     },
     {
-      "name": "Station AirPlay для Luna", "icon": "airplay", "accent": "lilac", "category": "music", "stars": 6,
+      "name": "Station AirPlay для Luna", "icon": "airplay", "category": "music", "stars": 9,
       "repo": "https://github.com/ryysel/Station-airplay",
-      "description": "Передавайте звук с iPhone, iPad или Mac на Станцию.",
-      "requirements": "Luna. Поддержка кнопок и дисплея зависит от модели.",
-      "features": [
-        "AirPlay 2",
-        "Воспроизведение на нескольких колонках",
-        "Громкость с телефона на совместимых моделях"
-      ],
       "screenshot": {
         "file": "assets/screenshots/station-airplay.jpg",
         "alt": "Список доступных Станций в меню AirPlay на iPhone",
-        "source": "https://github.com/ryysel/Station-airplay/blob/HEAD/docs/assets/airplay-picker.jpg",
+        "source": "https://github.com/ryysel/Station-airplay/blob/main/docs/assets/airplay-picker.jpg",
         "width": 590,
         "height": 1280
       },
+      "description": "Передавайте звук по AirPlay 2 и продолжайте говорить с Алисой во время музыки.",
+      "requirements": "Linux, SSH, YAM 0.2.5+, Luna 0.2.32+ и устройство Apple в той же сети. Другой приёмник AirPlay может занять нужные порты.",
+      "features": [
+        "Звук с iPhone, iPad или Mac, в том числе на нескольких колонках",
+        "Настройки звука и подсветки в веб-панели Luna",
+        "Приглушение музыки, голосовые команды, громкость и кнопки в зависимости от модели",
+        "Передача видео и повтор экрана не поддерживаются"
+      ],
       "yamInstall": {
         "command": "yam install airplay/airplay-luna",
-        "note": "Нужны Luna, YAM 0.2.5 или новее и официальный реестр v2.",
+        "note": "Подключите официальный реестр v2. После установки выберите Станцию в меню AirPlay на устройстве Apple.",
         "source": "https://github.com/ryysel/Station-airplay"
       },
       "compatibility": [
-        {"model":"station1","status":"declared"},{"model":"station2","status":"declared"},
-        {"model":"lite1","status":"declared"},{"model":"lite2","status":"declared"},
-        {"model":"mini1","status":"declared"},{"model":"mini2","status":"declared"},
-        {"model":"mini3","status":"declared"},{"model":"midi","status":"declared"}
+        {"model":"station2","status":"tested","note":"На колонке проверены звук и управление. Кнопка Алисы поддерживается.","source":"https://github.com/ryysel/Station-airplay#поддерживаемые-модели"},
+        {"model":"mini2","status":"tested","note":"На колонке проверены звук и управление. Кнопка Алисы поддерживается.","source":"https://github.com/ryysel/Station-airplay#поддерживаемые-модели"},
+        {"model":"lite2","status":"tested","variant":"с часами и без","note":"Автор подтверждает проверку обеих версий на физических колонках.","source":"https://github.com/ryysel/Station-airplay#поддерживаемые-модели"},
+        {"model":"lite1","status":"tested","firmware":"0.369.1.46.4778262442.20261013.297","note":"Звук и управление без кнопки Алисы. Громкость AirPlay меняет приёмник.","source":"https://github.com/ryysel/Station-airplay/blob/main/docs/validation/LITE_20261116.md"},
+        {"model":"mini1","status":"tested","firmware":"1.305.4.16.3237824040.20250721","note":"Проверены голосовые команды и громкость. Кнопка Алисы недоступна.","source":"https://github.com/ryysel/Station-airplay/blob/main/docs/validation/MINI_20261112.md"},
+        {"model":"mini3","status":"tested","variant":"Bergamot","firmware":"0.369.1.50.4794652521.20261021.117","note":"На версии 2.1.1 проверили управление с отдельной настройкой. С 2.1.3 она входит в пакет.","source":"https://github.com/ryysel/Station-airplay/blob/main/docs/validation/MINI3_20261107.md"},
+        {"model":"midi","status":"tested","variant":"Cucumber","note":"Автор сообщает о проверке на Миди с включённым управлением.","source":"https://github.com/ryysel/Station-airplay#поддерживаемые-модели"},
+        {"model":"station3","status":"tested","variant":"Orion","note":"Голос, громкость и приглушение музыки. Кольцом управляет штатная Алиса.","source":"https://github.com/ryysel/Station-airplay/pull/49"},
+        {"model":"mini3pro","status":"emulated","variant":"Pickle","note":"Профиль только для звука. На стенде проверены установка и запуск приёмника. Воспроизведение на колонке не подтверждено.","source":"https://github.com/ryysel/Station-airplay#поддерживаемые-модели"},
+        {"model":"street","status":"emulated","variant":"Mango","note":"В эмуляторе проверили запуск. Звук и светодиоды на физической колонке не проверяли.","source":"https://github.com/ryysel/Station-airplay#поддерживаемые-модели"}
       ]
     },
     {
-      "name": "NabuStation", "icon": "tv", "accent": "lilac", "category": "voice", "stars": 3,
+      "name": "NabuStation", "icon": "tv", "category": "voice", "stars": 8,
       "repo": "https://github.com/qwikly3/NabuStation",
-      "description": "Добавьте Станции голосовое управление умным домом и режим Android TV.",
-      "requirements": "Для голосового режима нужны Debian на Станции и Home Assistant. ТВ-режим работает в Android 6.",
+      "description": "Превратите Станцию в голосового помощника Home Assistant или медиаплеер для телевизора.",
+      "requirements": "Нужна Станция 1 с root. Голосовой режим требует Debian, SSH и Home Assistant 2024.8+. Для ТВ используется Android 6. Музыкальные модули подключаются отдельно.",
       "features": [
-        "Голосовые команды через Home Assistant Assist",
-        "Музыка из Music Assistant через Snapcast",
+        "Активация фразой «Окей Набу» и управление через Assist",
+        "Голосовые будильники и таймер сна",
+        "Music Assistant через Snapcast и Spotify Connect с Premium и Soloist",
         "ТВ-лаунчер, SmartTube и пульт на телефоне"
       ],
       "compatibility": [
-        {"model":"station1","status":"tested","note":"Автор проверил связку с Debian и Home Assistant 2026.7."}
+        {"model":"station1","status":"tested","note":"Автор проверил голосовой режим с Debian, Home Assistant 2026.7, Music Assistant и Spotify Premium. Для ТВ проверена конкретная сборка Android 6 с busybox-smp."}
       ]
     },
     {
-      "name": "midipult", "icon": "dial", "accent": "cyan", "category": "control", "stars": 8,
+      "name": "midipult", "icon": "remote", "category": "control", "stars": 17,
       "repo": "https://github.com/RoBiN19666/midipult",
-      "description": "Настраивайте экран и подсветку Станции и включайте радио из браузера.",
-      "features": [
-        "Управление дисплеем и LED-кольцом",
-        "Интернет-радио и локальная аудиотека",
-        "Сценарии по расписанию"
-      ],
       "screenshot": {
         "file": "assets/screenshots/midipult.jpg",
         "alt": "Настройки дисплея Яндекс Станции Миди в панели midipult",
@@ -401,18 +494,21 @@
         "width": 1500,
         "height": 1289
       },
+      "description": "Управляйте Яндекс Музыкой, будильниками и анимациями экрана из браузера.",
+      "requirements": "Станция Миди с root и Entware. Панель работает на колонке. Установщик настраивает Luna и нужные пакеты. Для нейросети нужен доступ к API выбранного сервиса.",
+      "features": [
+        "Интерактивная 3D-модель Станции с экраном и LED-кольцом",
+        "Яндекс Музыка, интернет-радио и локальная аудиотека",
+        "Будильники, сценарии по расписанию и резервные копии",
+        "Голосовые команды и подключение OpenAI или Claude"
+      ],
       "compatibility": [
-        {"model":"midi","status":"tested","note":"Автор сообщает о проверке на физической Станции Миди."}
+        {"model":"midi","status":"tested","note":"Проверена связка с Entware и Luna. Автор приводит номер прошивки без последнего суффикса.","variant":"Cucumber","firmware":"0.369.1.46.4778262955.20261013","source":"https://github.com/RoBiN19666/midipult#проверено-на"}
       ]
     },
     {
-      "name": "Плеер «Звук»", "icon": "headphones", "accent": "rose", "category": "music", "stars": 8,
+      "name": "Плеер «Звук»", "icon": "headphones", "category": "music", "stars": 9,
       "repo": "https://github.com/derangedabbot/zvuk-yandex-station-player",
-      "description": "Слушайте музыку из «Звука» на Станции.",
-      "features": [
-        "Поиск треков, альбомов и плейлистов",
-        "Очередь и управление плеером из браузера"
-      ],
       "screenshot": {
         "file": "assets/screenshots/zvuk.jpg",
         "alt": "Поиск, текущий трек и очередь воспроизведения в веб-плеере «Звук»",
@@ -420,93 +516,121 @@
         "width": 1500,
         "height": 840
       },
-      "compatibility": [
-        {"model":"station2","status":"tested","firmware":"0.369.1.50"}
-      ]
-    },
-    {
-      "name": "NOEMA Alice", "icon": "home", "accent": "green", "category": "voice", "stars": 15,
-      "repo": "https://github.com/e2ret/noema-alice",
-      "description": "Управляйте Home Assistant голосом с локальной обработкой речи.",
-      "requirements": "Home Assistant и компьютер для локального моста.",
+      "description": "Слушайте «Звук» и переключайте треки голосом или в браузере.",
+      "requirements": "Станция 2 с root, SSH, аккаунт «Звука» и домашняя сеть. Для сборки нужен компьютер с Docker.",
       "features": [
-        "Активация словом «Алиса»",
-        "Распознавание речи через Vosk и ответы через Home Assistant Assist"
+        "Поиск треков, альбомов и плейлистов, управление очередью",
+        "Веб-панель и подсветка во время воспроизведения",
+        "Дополнительный голосовой модуль для запуска, паузы, продолжения, перехода к следующему треку и остановки"
       ],
       "compatibility": [
-        {"model":"mini1","variant":"YNDX-0004","status":"tested"}
+        {"model":"station2","status":"tested","firmware":"0.369.1.50","variant":"yandexmidi","note":"Проверено на 64-битной системе. Другие модели автор не проверял."}
       ]
     },
     {
-      "name": "Quasar Bridge", "icon": "route", "accent": "cyan", "category": "voice", "stars": 67,
-      "repo": "https://github.com/skrashevich/quasar-bridge",
-      "description": "Подключите свою нейросеть и Home Assistant к голосовым командам Алисы.",
-      "requirements": "Нужен интернет. Распознавание речи и озвучивание работают через облако Яндекса.",
+      "name": "NOEMA Alice", "icon": "offline-home", "category": "voice", "stars": 18,
+      "repo": "https://github.com/e2ret/noema-alice",
+      "description": "Управляйте домом голосом с локальным распознаванием речи без облака Яндекса.",
+      "requirements": "Станция Мини 1, сервер для локального моста и Home Assistant с Assist, распознаванием и синтезом речи. Инструкция проекта предусматривает сброс и повторную привязку колонки.",
       "features": [
-        "Своя нейросеть отвечает на выбранные вопросы",
-        "Home Assistant обрабатывает команды умного дома",
-        "Музыка, погода и таймеры остаются доступны через Алису"
+        "Слово «Алиса» распознаёт колонка, команды обрабатывают Vosk и Assist",
+        "Озвучивание ответов через Piper или Silero, подключение локальной нейросети по желанию",
+        "Объявления, файлы и интернет-радио через Home Assistant"
+      ],
+      "compatibility": [
+        {"model":"mini1","variant":"YNDX-0004","status":"tested","note":"В документации описана проверенная связка с локальным мостом для первого поколения Мини."}
+      ]
+    },
+    {
+      "name": "Quasar Bridge", "icon": "route", "category": "voice", "stars": 131,
+      "repo": "https://github.com/skrashevich/quasar-bridge",
+      "screenshot": {
+        "file": "assets/screenshots/quasar-bridge.png",
+        "alt": "Обзор Quasar Bridge с правилами для голосовых запросов, выбранной нейросетью и состоянием сервисов",
+        "source": "https://github.com/skrashevich/quasar-bridge/blob/main/docs/images/web-panel-overview-dark.png",
+        "width": 1040,
+        "height": 925
+      },
+      "description": "Выбирайте, какие вопросы оставить Алисе, а какие передать нейросети или Home Assistant.",
+      "requirements": "Root по SSH, компьютер для установки и интернет. Распознавание речи и озвучивание остаются в облаке Яндекса. Для ИИ подойдёт совместимый с OpenAI API сервис или аккаунт ChatGPT. Home Assistant нужен только для умного дома.",
+      "features": [
+        "Свои правила для музыки, погоды, таймеров и команд умного дома",
+        "Нейросеть помнит контекст и принимает уточнения без повторного вызова Алисы",
+        "Веб-панель с историей диалогов и проверкой фраз",
+        "Встроенный приёмник AirPlay и поддержка своих слов активации через station-wakeword"
       ],
       "compatibility": [
         {"model":"station2","status":"tested","note":"На физической колонке проверены голосовые ответы нейросети и команды Home Assistant.","source":"https://github.com/skrashevich/quasar-bridge/blob/main/docs/validation.md"},
-        {"model":"midi","status":"tested","note":"Автор проверил установку, обновление и автозапуск."},
-        {"model":"lite1","status":"tested","note":"В README подтверждена работа на Станции Лайт."}
+        {"model":"midi","status":"tested","note":"Автор проверил установку, обновление и автозапуск.","source":"https://github.com/skrashevich/quasar-bridge#на-каких-колонках-проверено"},
+        {"model":"lite1","status":"tested","note":"В README подтверждена работа на Станции Лайт.","source":"https://github.com/skrashevich/quasar-bridge#на-каких-колонках-проверено"}
       ]
     },
     {
-      "name": "station-airplay (Go)", "icon": "receiver", "accent": "lilac", "category": "music", "stars": 4,
+      "name": "station-airplay (Go)", "icon": "receiver", "category": "music", "stars": 8,
       "repo": "https://github.com/skrashevich/station-airplay",
-      "description": "Принимайте звук с устройств Apple через отдельный приёмник AirPlay 2.",
-      "requirements": "Станция на Linux с glibc и ALSA.",
+      "description": "Передавайте звук с iPhone на Станцию по AirPlay 2 без установки Luna.",
+      "requirements": "Root и Linux с glibc и ALSA. Нужна общая сеть с поддержкой mDNS. Вывод звука в Android ARM64 экспериментальный. Android ARMv7 не поддерживается.",
       "features": [
-        "Работает самостоятельно или внутри Quasar Bridge",
-        "Базовое групповое воспроизведение с iPhone"
+        "Самостоятельный приёмник или часть Quasar Bridge",
+        "Приём AAC и ALAC, голосовые команды Алисы",
+        "Пользователь подтвердил воспроизведение на двух колонках с одного iPhone. Точная синхронизация и стабильность длинных сеансов не проверены"
       ],
       "yamInstall": {
-        "command": "yam install skrashevich/station-airplay",
-        "note": "Нужен YAM v2 с подключённым официальным реестром.",
+        "prefix": "station-airplay",
+        "platforms": {
+          "midi": "cucumber",
+          "station2": "yandexmidi",
+          "mini1": "yandexmini",
+          "mini2": "yandexmini_2"
+        },
+        "note": "Пакет запускает приёмник и включает автозапуск. На Мини 1 и Мини 2 есть только стендовые проверки.",
         "source": "https://github.com/skrashevich/station-airplay#через-yam-v2"
       },
       "compatibility": [
-        {"model":"midi","status":"tested","note":"Подтверждены обнаружение с iPhone и воспроизведение."},
-        {"model":"station2","status":"tested","note":"Подтверждены обнаружение с iPhone и воспроизведение."}
+        {"model":"midi","status":"tested","note":"Подтверждены обнаружение с iPhone и воспроизведение.","firmware":"0.369.1.46.4778262955.20261013.160","source":"https://github.com/skrashevich/station-airplay/blob/main/docs/validation.md"},
+        {"model":"station2","status":"tested","note":"Подтверждены обнаружение с iPhone и воспроизведение.","firmware":"0.369.1.46.4793639783.20261020.295","source":"https://github.com/skrashevich/station-airplay/blob/main/docs/validation.md"},
+        {"model":"mini1","status":"emulated","note":"На стенде Kuyase проверены установка через YAM, звук через виртуальный аудиовыход и перезапуск версии 0.1.2.","source":"https://github.com/skrashevich/station-airplay/blob/main/docs/kuyase-validation.md"},
+        {"model":"mini2","status":"emulated","variant":"с часами и без","note":"На стенде Kuyase проверены установка через YAM, звук через виртуальный аудиовыход и перезапуск версии 0.1.2.","source":"https://github.com/skrashevich/station-airplay/blob/main/docs/kuyase-validation.md"}
       ]
     },
     {
-      "name": "station-wakeword", "icon": "trigger", "accent": "green", "category": "voice", "stars": 34,
+      "name": "station-wakeword", "icon": "listen", "category": "voice", "stars": 42,
       "repo": "https://github.com/tangenx/station-wakeword",
       "description": "Научите Станцию откликаться на своё слово, например «Джарвис».",
+      "requirements": "Root по ADB или SSH и 64-битная Linux-прошивка со штатной Алисой. Стрит, Макс и Станция 1 не поддерживаются.",
       "features": [
-        "Запись примеров и обучение на самой Станции",
-        "Веб-панель для управления словами активации"
+        "Запишите примеры своим голосом через микрофоны Станции",
+        "Обучение на самой колонке занимает несколько минут",
+        "Управляйте словами в веб-панели. Штатные слова активации продолжают работать"
       ],
       "yamInstall": {
         "command": "yam --platform yandexmini_2 install tangenx/wakeword",
-        "note": "Пример для Мини 2. Для другой модели выберите её профиль по инструкции.",
+        "note": "Команда для Мини 2 с YAM 0.2+ и официальным реестром. Для другой модели замените yandexmini_2 на её профиль YAM.",
         "source": "https://github.com/tangenx/station-wakeword#через-yam"
       },
       "compatibility": [
-        {"model":"station2","status":"tested"},
-        {"model":"mini2","status":"tested"},
-        {"model":"mini3","status":"tested"},
-        {"model":"lite1","status":"declared","note":"Автор ожидает, что заработает на совместимой прошивке."},
-        {"model":"lite2","status":"declared","note":"Автор ожидает, что заработает на совместимой прошивке."},
-        {"model":"midi","status":"declared","note":"Автор ожидает, что заработает на совместимой прошивке."}
+        {"model":"station2","status":"tested","source":"https://github.com/tangenx/station-wakeword#станции","note":"На колонке проверены запись слова, обучение, активация и ответ Алисы."},
+        {"model":"mini2","status":"tested","source":"https://github.com/tangenx/station-wakeword#станции","note":"На колонке проверены запись слова, обучение, активация и ответ Алисы."},
+        {"model":"mini3","status":"tested","source":"https://github.com/tangenx/station-wakeword#станции","note":"На колонке проверены запись слова, обучение, активация и ответ Алисы."},
+        {"model":"lite1","status":"declared","note":"Автор ожидает, что заработает на совместимой прошивке.","source":"https://github.com/tangenx/station-wakeword#станции"},
+        {"model":"lite2","status":"declared","note":"Автор ожидает, что заработает на совместимой прошивке.","source":"https://github.com/tangenx/station-wakeword#станции"},
+        {"model":"midi","status":"declared","note":"Автор ожидает, что заработает на совместимой прошивке.","source":"https://github.com/tangenx/station-wakeword#станции"}
       ]
     },
     {
-      "name": "Yandex Quasar", "icon": "satellite", "accent": "cyan", "category": "voice", "stars": 5,
+      "name": "Yandex Quasar", "icon": "home-clock", "category": "voice", "stars": 15,
       "repo": "https://github.com/darkdarin/yandex-quasar",
-      "description": "Используйте Станцию как голосовой терминал Home Assistant Assist.",
-      "requirements": "Home Assistant с HACS и Quasar Adapter. Для музыки нужен Music Assistant.",
+      "description": "Зовите Алису, чтобы управлять домом через Assist, ставить будильники и слушать музыку.",
+      "requirements": "Root по SSH или ADB, Home Assistant с HACS, Quasar Adapter и русскоязычный Assist в одной сети со Станцией. Для музыки нужен Music Assistant.",
       "features": [
-        "Голосовые команды с локальным или облачным распознаванием в Home Assistant",
-        "Таймеры с отсчётом на дисплее Станции",
-        "Музыка через Sendspin и голосовые объявления из автоматизаций"
+        "Локальное или облачное распознавание в Home Assistant без облака Яндекса",
+        "Продолжение диалога без повторного обращения «Алиса»",
+        "Таймеры и будильники на часах Станции, события для автоматизаций",
+        "Музыка через Sendspin и голосовые объявления"
       ],
       "compatibility": [
-        {"model":"midi","variant":"Cucumber","status":"tested","firmware":"0.369.1.50"},
-        {"model":"lite2","variant":"Plum","status":"declared","note":"Модель указана в предложении для каталога. Подтверждение проверки в README отсутствует.","source":"https://github.com/Razdva122/awesome-yandex-station/issues/1"}
+        {"model":"midi","variant":"Cucumber","status":"tested","firmware":"0.369.1.50","source":"https://github.com/darkdarin/yandex-quasar#что-понадобится"},
+        {"model":"lite2","variant":"Plum","status":"tested","note":"Автор подтвердил проверку на Лайт 2 с платой Plum. Номер прошивки указан только для Миди.","source":"https://github.com/darkdarin/yandex-quasar#что-понадобится"}
       ]
     }
   ]

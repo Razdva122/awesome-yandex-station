@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T11:45:25.434Z",
+  "checkedAt": "2026-12-22T15:20:54.070Z",
   "repositories": {
     "https://github.com/Olegu621/OPENSTATION": {
       "stars": 104,
@@ -70,7 +70,21 @@
       "release": {
         "version": "v1.6.2",
         "publishedAt": "2026-12-05T07:28:55Z",
-        "url": "https://github.com/Horohi/soloist-station-lite/releases/tag/v1.6.2"
+        "url": "https://github.com/Horohi/soloist-station-lite/releases/tag/v1.6.2",
+        "packages": [
+          "horohi-soloist-1.6.2-bergamot.yampkg",
+          "horohi-soloist-1.6.2-cucumber.yampkg",
+          "horohi-soloist-1.6.2-orion.yampkg",
+          "horohi-soloist-1.6.2-pickle.yampkg",
+          "horohi-soloist-1.6.2-plum.yampkg",
+          "horohi-soloist-1.6.2-yandexmicro.yampkg",
+          "horohi-soloist-1.6.2-yandexmidi.yampkg",
+          "horohi-soloist-1.6.2-yandexmini.yampkg",
+          "horohi-soloist-1.6.2-yandexmini_2.yampkg",
+          "horohi-soloist-1.6.2-yandexplum.yampkg",
+          "horohi-soloist-1.6.2-yandexstation.yampkg",
+          "horohi-soloist-1.6.2-yandexstation_2.yampkg"
+        ]
       }
     },
     "https://github.com/awtainq/Alice-apple-music": {
@@ -78,7 +92,10 @@
       "release": {
         "version": "v0.3.8",
         "publishedAt": "2026-11-02T21:30:31Z",
-        "url": "https://github.com/awtainq/Alice-apple-music/releases/tag/v0.3.8"
+        "url": "https://github.com/awtainq/Alice-apple-music/releases/tag/v0.3.8",
+        "packages": [
+          "awtainq-apple-music-0.3.8-yandexmidi.yampkg"
+        ]
       }
     },
     "https://github.com/rodyatotu/soundya": {
@@ -94,7 +111,19 @@
       "release": {
         "version": "v0.7.8",
         "publishedAt": "2026-12-10T05:34:17Z",
-        "url": "https://github.com/SPAWNRYS-ban/ytm-alice/releases/tag/v0.7.8"
+        "url": "https://github.com/SPAWNRYS-ban/ytm-alice/releases/tag/v0.7.8",
+        "packages": [
+          "ytm-alice-0.7.8-bergamot.yampkg",
+          "ytm-alice-0.7.8-cucumber.yampkg",
+          "ytm-alice-0.7.8-mango.yampkg",
+          "ytm-alice-0.7.8-orion.yampkg",
+          "ytm-alice-0.7.8-pickle.yampkg",
+          "ytm-alice-0.7.8-plum.yampkg",
+          "ytm-alice-0.7.8-yandexmicro.yampkg",
+          "ytm-alice-0.7.8-yandexmini.yampkg",
+          "ytm-alice-0.7.8-yandexmini_2.yampkg",
+          "ytm-alice-0.7.8-yandexstation_2.yampkg"
+        ]
       }
     },
     "https://github.com/nyakokitsu/luna": {
@@ -178,7 +207,20 @@
       "release": {
         "version": "v0.3.0",
         "publishedAt": "2026-11-16T05:17:02Z",
-        "url": "https://github.com/skrashevich/station-airplay/releases/tag/v0.3.0"
+        "url": "https://github.com/skrashevich/station-airplay/releases/tag/v0.3.0",
+        "packages": [
+          "station-airplay-0.3.0-bergamot.yampkg",
+          "station-airplay-0.3.0-cucumber.yampkg",
+          "station-airplay-0.3.0-mango.yampkg",
+          "station-airplay-0.3.0-orion.yampkg",
+          "station-airplay-0.3.0-pickle.yampkg",
+          "station-airplay-0.3.0-plum.yampkg",
+          "station-airplay-0.3.0-yandexmicro.yampkg",
+          "station-airplay-0.3.0-yandexmidi.yampkg",
+          "station-airplay-0.3.0-yandexmini.yampkg",
+          "station-airplay-0.3.0-yandexmini_2.yampkg",
+          "station-airplay-0.3.0-yandexplum.yampkg"
+        ]
       }
     },
     "https://github.com/tangenx/station-wakeword": {
