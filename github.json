@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T04:20:19.787Z",
+  "checkedAt": "2026-12-24T11:40:25.371Z",
   "repositories": {
     "https://github.com/ryysel/Station-Music-Light": {
       "stars": 4,
@@ -10,7 +10,7 @@
       }
     },
     "https://github.com/duowaveai/duowave": {
-      "stars": 12,
+      "stars": 13,
       "release": {
         "version": "v0.42.0",
         "publishedAt": "2026-12-23T19:28:23Z",
@@ -36,9 +36,9 @@
     "https://github.com/Olegu621/OPENSTATION": {
       "stars": 114,
       "release": {
-        "version": "v2.0.29",
-        "publishedAt": "2026-12-23T19:00:05Z",
-        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.29"
+        "version": "v2.0.32",
+        "publishedAt": "2026-12-24T07:23:15Z",
+        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.32"
       }
     },
     "https://github.com/trudenboy/ma-provider-yandex-station": {
@@ -58,7 +58,7 @@
       }
     },
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 177,
+      "stars": 182,
       "release": {
         "version": "v0.11.3",
         "publishedAt": "2026-12-24T01:37:10Z",
@@ -74,7 +74,7 @@
       }
     },
     "https://github.com/Morvex885/pulsar": {
-      "stars": 152,
+      "stars": 153,
       "release": {
         "version": "v0.9.0",
         "publishedAt": "2026-12-17T14:20:53Z",
