@@ -1,5 +1,10 @@
 // Project glyphs describe individual features. Category glyphs are reserved for labels and filters.
 export const projectIcons = {
+  'light-disc': '<path d="M12 3a9 9 0 1 0 9 9M6.5 12A5.5 5.5 0 0 1 12 6.5"/><circle cx="12" cy="12" r="2"/><path d="m18 2 1.1 2.9L22 6l-2.9 1.1L18 10l-1.1-2.9L14 6l2.9-1.1Z" fill="currentColor"/>',
+  'voice-persona': '<circle cx="8" cy="8" r="4"/><path d="M2 20v-1a6 6 0 0 1 12 0v1M16 9v5m3-8v11m3-7v3"/>',
+  sunrise: '<path d="M2 17h20M6 17a6 6 0 0 1 12 0M12 3v5M9 6l3-3 3 3M3.5 8.5 5 10m14 0 1.5-1.5M6 21h12"/>',
+  'tv-sound': '<rect x="2" y="3" width="20" height="15" rx="2.5"/><path d="M8 21h8M6 10v1m3-3.5v6M12 6v9m3-7.5v6m3-3.5v1"/>',
+  cat: '<path d="M4 10V3l5 3a15 15 0 0 1 6 0l5-3v7c4 7-1.5 11-8 11S0 17 4 10ZM8 11.5v1m8-1v1m-8 3.2q4 3.6 8 0"/>',
   'open-station': '<rect x="5" y="2.5" width="14" height="19" rx="4"/><path d="M5 8h14M9 5.3h6"/><circle cx="12" cy="14.6" r="3.3"/>',
   'music-library': '<path d="M3 5v14M7 3v16m6-4V6l8-2v9"/><ellipse cx="10.5" cy="16.5" rx="2.5" ry="2.2"/><ellipse cx="18.5" cy="14.5" rx="2.5" ry="2.2"/>',
   wifi: '<path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8.5 16a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="20" r="1" fill="currentColor"/>',

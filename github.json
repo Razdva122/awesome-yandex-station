@@ -1,12 +1,44 @@
 {
-  "checkedAt": "2026-12-23T11:37:21.037Z",
+  "checkedAt": "2026-12-24T04:20:19.787Z",
   "repositories": {
-    "https://github.com/Olegu621/OPENSTATION": {
-      "stars": 112,
+    "https://github.com/ryysel/Station-Music-Light": {
+      "stars": 4,
       "release": {
-        "version": "v2.0.28",
-        "publishedAt": "2026-12-23T05:37:38Z",
-        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.28"
+        "version": "v0.2.6",
+        "publishedAt": "2026-12-13T13:21:10Z",
+        "url": "https://github.com/ryysel/Station-Music-Light/releases/tag/v0.2.6"
+      }
+    },
+    "https://github.com/duowaveai/duowave": {
+      "stars": 12,
+      "release": {
+        "version": "v0.42.0",
+        "publishedAt": "2026-12-23T19:28:23Z",
+        "url": "https://github.com/duowaveai/duowave/releases/tag/v0.42.0"
+      }
+    },
+    "https://github.com/websanya/station-suite": {
+      "stars": 0,
+      "release": {
+        "version": "v0.2.2",
+        "publishedAt": "2026-12-22T09:22:50Z",
+        "url": "https://github.com/websanya/station-suite/releases/tag/v0.2.2"
+      }
+    },
+    "https://github.com/07enzo07-cmd/tv-yandex-audio-sync": {
+      "stars": 1,
+      "release": null
+    },
+    "https://github.com/alice-and-cheshire/cheshire": {
+      "stars": 0,
+      "release": null
+    },
+    "https://github.com/Olegu621/OPENSTATION": {
+      "stars": 114,
+      "release": {
+        "version": "v2.0.29",
+        "publishedAt": "2026-12-23T19:00:05Z",
+        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.29"
       }
     },
     "https://github.com/trudenboy/ma-provider-yandex-station": {
@@ -26,11 +58,11 @@
       }
     },
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 155,
+      "stars": 177,
       "release": {
-        "version": "v0.11.2",
-        "publishedAt": "2026-12-21T15:01:17Z",
-        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.11.2"
+        "version": "v0.11.3",
+        "publishedAt": "2026-12-24T01:37:10Z",
+        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.11.3"
       }
     },
     "https://github.com/nyakokitsu/yam": {
@@ -42,7 +74,7 @@
       }
     },
     "https://github.com/Morvex885/pulsar": {
-      "stars": 151,
+      "stars": 152,
       "release": {
         "version": "v0.9.0",
         "publishedAt": "2026-12-17T14:20:53Z",
@@ -50,7 +82,7 @@
       }
     },
     "https://github.com/dimap/yapanel-web": {
-      "stars": 107,
+      "stars": 106,
       "release": {
         "version": "v0.3.1",
         "publishedAt": "2026-11-08T23:07:41Z",
@@ -107,7 +139,7 @@
       }
     },
     "https://github.com/SPAWNRYS-ban/ytm-alice": {
-      "stars": 40,
+      "stars": 41,
       "release": {
         "version": "v0.7.8",
         "publishedAt": "2026-12-10T05:34:17Z",
@@ -139,7 +171,7 @@
       "release": null
     },
     "https://github.com/rison1337/Alisa-ChatGPT-voice-assistant": {
-      "stars": 96,
+      "stars": 97,
       "release": {
         "version": "v0.3.12",
         "publishedAt": "2026-12-03T15:16:02Z",
@@ -203,7 +235,7 @@
       }
     },
     "https://github.com/skrashevich/station-airplay": {
-      "stars": 8,
+      "stars": 9,
       "release": {
         "version": "v0.3.0",
         "publishedAt": "2026-11-16T05:17:02Z",

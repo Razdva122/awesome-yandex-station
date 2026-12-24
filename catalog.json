@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22",
+  "checkedAt": "2026-12-24",
   "models": {
     "station1": "Станция 1",
     "station2": "Станция 2",
@@ -21,6 +21,125 @@
     "music": "Музыка"
   },
   "projects": [
+    {
+      "name": "Full Music", "icon": "light-disc", "category": "music", "stars": 4,
+      "repo": "https://github.com/ryysel/Station-Music-Light",
+      "screenshot": {
+        "file": "assets/screenshots/full-music.webp",
+        "alt": "Три примера того, как Full Music подбирает цвет кольца Станции по обложке альбома",
+        "source": "https://github.com/ryysel/Station-Music-Light/blob/7582635a97063c3d18705966b304f4ef1b0b8661/docs/assets/cover-colors.webp",
+        "credit": "Station Music Light contributors · MIT",
+        "width": 1920,
+        "height": 342
+      },
+      "description": "Слушайте оригиналы песен вместо случайных ремиксов и меняйте громкость отдельно в каждой комнате.",
+      "requirements": "Нужны root, YAM и Luna 0.2.43 или новее с разрешением на запуск бинарных плагинов. Для мультирума настройте группу и сертификаты на каждой Станции.",
+      "features": [
+        "Если Алиса выбрала кавер или 8-bit, плагин ищет полную запись по названию и исполнителю. Если её нет, продолжает играть выбранная версия",
+        "Команда «играй везде» переносит трек на группу колонок с сохранением позиции",
+        "Подсветка подстраивается под цвет обложки. Можно оставить только подсветку и слушать штатный плеер"
+      ],
+      "yamInstall": {
+        "command": "yam install airplay/music-light",
+        "note": "Подключите реестр YAM v2. После первой установки включите автозапуск плагина .music-light в панели Luna через Endpoints → service/enable.",
+        "source": "https://github.com/ryysel/Station-Music-Light#install"
+      },
+      "compatibilityNote": "На тестовых сборках 0.2.6 проверили замену песни и переход к следующему треку на четырёх колонках. Синхронность звука на слух не оценивали. Для остальных моделей наличие сборки не подтверждает работу.",
+      "compatibility": [
+        {"model":"mini2","status":"tested","note":"Голосовые команды громкости проверили и на ведущей, и на ведомой колонке.","source":"https://github.com/ryysel/Station-Music-Light#на-каких-колонках-работает"},
+        {"model":"lite2","status":"tested","note":"В группе одновременно работали две Лайт 2.","source":"https://github.com/ryysel/Station-Music-Light#на-каких-колонках-работает"},
+        {"model":"station2","status":"tested","variant":"yandexstation_2","note":"Проверили подсветку верхней панели и смену цвета при переходе к следующей песне.","source":"https://github.com/ryysel/Station-Music-Light#на-каких-колонках-работает"},
+        {"model":"mini1","status":"declared","note":"Подсветка логотипа."},
+        {"model":"lite1","status":"declared"},
+        {"model":"midi","status":"declared"},
+        {"model":"mini3","status":"declared"},
+        {"model":"mini3pro","status":"declared","note":"Без подсветки."},
+        {"model":"station3","status":"declared","note":"Без подсветки."},
+        {"model":"street","status":"declared"}
+      ]
+    },
+    {
+      "name": "DuoWave Gateway", "icon": "voice-persona", "category": "voice", "stars": 12,
+      "repo": "https://github.com/duowaveai/duowave",
+      "screenshot": {
+        "file": "assets/screenshots/duowave.png",
+        "alt": "Выбор голосового персонажа для колонки в мобильной панели DuoWave",
+        "source": "https://github.com/duowaveai/duowave/blob/v0.42.0/docs/media/panel-characters-light.png",
+        "credit": "DuoWave · CC BY 4.0",
+        "width": 860,
+        "height": 1864
+      },
+      "description": "Создайте для Станции ИИ-помощника со своим характером, голосом и словом активации.",
+      "requirements": "Нужны root, YAM 0.2 с официальным реестром и доступ к выбранной ИИ-модели. Для ресурсоёмких задач можно подключить компьютер.",
+      "features": [
+        "Переключайте персонажей и настраивайте их в браузере с телефона",
+        "Подключайте сервисы и инструменты MCP, чтобы помощник выполнял поручения и напоминал о делах",
+        "Голосовые запросы можно направить на саму колонку или на свой сервер, а затем вернуть Алису"
+      ],
+      "yamInstall": {
+        "command": "yam install duowave/gateway",
+        "note": "Установка запускает шлюз. Голосовые запросы по-прежнему получает Алиса. Чтобы переключить их на DuoWave, откройте пульт по адресу из установщика и выберите шлюз.",
+        "source": "https://github.com/duowaveai/duowave/blob/main/station-client/README.md#пакет-yam-шлюз-на-самой-колонке"
+      },
+      "compatibilityNote": "Сам шлюз запускали на Лайт 2 и Мини 2. Для Миди проверили только связь с сервером. На стенде проверяли скрипты установки в эмуляторе.",
+      "compatibility": [
+        {"model":"lite2","variant":"Plum","status":"tested","note":"В 0.40.1 пользователь заметил рост расхода памяти. Автор сообщил об исправлении в 0.41.0, повторной проверки в отчёте пока нет.","source":"https://github.com/duowaveai/duowave/issues/20"},
+        {"model":"mini2","status":"tested","source":"https://github.com/duowaveai/duowave/blob/main/station-client/README.md#пакет-yam-шлюз-на-самой-колонке"},
+        {"model":"midi","status":"experimental","note":"Колонка передавала голос шлюзу на сервере. Запуск шлюза на самой Миди не подтверждён.","source":"https://github.com/duowaveai/duowave/blob/main/station-client/README.md#пакет-yam-шлюз-на-самой-колонке"},
+        {"model":"lite1","status":"emulated","source":"https://github.com/duowaveai/duowave/blob/main/station-client/README.md#пакет-yam-шлюз-на-самой-колонке"},
+        {"model":"mini1","status":"emulated","source":"https://github.com/duowaveai/duowave/blob/main/station-client/README.md#пакет-yam-шлюз-на-самой-колонке"},
+        {"model":"station2","status":"emulated","source":"https://github.com/duowaveai/duowave/blob/main/station-client/README.md#пакет-yam-шлюз-на-самой-колонке"},
+        {"model":"mini3","status":"declared","note":"Только по описанию прошивки.","source":"https://github.com/duowaveai/duowave/blob/main/station-client/README.md#пакет-yam-шлюз-на-самой-колонке"},
+        {"model":"mini3pro","status":"declared","firmware":"0.369.1.50","note":"По данным автора, после перезагрузки на этой прошивке пропадает автозапуск шлюза. Полный сценарий на колонке не подтверждён.","source":"https://github.com/duowaveai/duowave/blob/main/station-client/README.md#пакет-yam-шлюз-на-самой-колонке"},
+        {"model":"station3","status":"declared","note":"Только по описанию прошивки.","source":"https://github.com/duowaveai/duowave/blob/main/station-client/README.md#пакет-yam-шлюз-на-самой-колонке"}
+      ]
+    },
+    {
+      "name": "station-suite", "icon": "sunrise", "category": "control", "stars": 0,
+      "repo": "https://github.com/websanya/station-suite",
+      "description": "Превратите подсветку в ночник с плавным рассветом, а на дисплее чередуйте часы и погоду.",
+      "requirements": "Нужна Станция на Linux с root. Для погоды, новостей и напоминаний нужен домашний сервер или VPS со службой station-companion-mcp. Для Telegram понадобится свой бот.",
+      "features": [
+        "Дисплей показывает температуру за окном, температуру по ощущениям и индекс качества воздуха",
+        "В ночные часы на дисплее остаётся только время",
+        "Утренняя сводка с прогнозом, новостями и напоминаниями",
+        "Обмен сообщениями через Telegram с выбранными чатами"
+      ],
+      "compatibilityNote": "Автор использует оба профиля на реальных колонках. Для показа погоды нужен дисплей с часами.",
+      "compatibility": [
+        {"model":"midi","variant":"Cucumber","status":"tested","note":"В версии 0.2.2 исправили зависание двоеточия на часах Миди.","source":"https://github.com/websanya/station-suite#ограничения-и-границы"},
+        {"model":"lite2","variant":"Plum с часами","status":"tested","note":"В профиле проверены кольцо и дисплей. Датчика приближения нет.","source":"https://github.com/websanya/station-suite/blob/main/profiles/plum.toml"}
+      ]
+    },
+    {
+      "name": "TV Audio Sync", "icon": "tv-sound", "category": "music", "stars": 1,
+      "repo": "https://github.com/07enzo07-cmd/tv-yandex-audio-sync",
+      "description": "Выводите звук телевизора на Станцию по Wi-Fi и слушайте его одновременно через динамики ТВ и колонки.",
+      "requirements": "Нужны root на Станции, телевизор и колонка в одной сети. Приёмник для колонки нужно собрать из исходников, а на ТВ установить отправитель для своей платформы.",
+      "features": [
+        "Станция использует микрофоны для автоматической настройки задержки звука",
+        "На Vivax с Android TV 11 проверили звук приложений без root на ТВ. Приложение должно разрешать захват звука",
+        "На VOX UHD-65WSB684U с webOS 10.1.3 проверили в том числе PS5 через HDMI. Для этой установки нужен root на ТВ"
+      ],
+      "compatibility": [
+        {"model":"mini2","variant":"Amlogic A113X","status":"tested","note":"Обе связки проверили с Мини 2. Задержка и управление громкостью зависят от телевизора, прошивки и источника звука. На других моделях результат не подтверждён.","source":"https://github.com/07enzo07-cmd/tv-yandex-audio-sync/blob/main/docs/TV_COMPATIBILITY.md"}
+      ]
+    },
+    {
+      "name": "Cheshire", "icon": "cat", "category": "voice", "stars": 0,
+      "repo": "https://github.com/alice-and-cheshire/cheshire",
+      "description": "Замените Алису своим голосовым помощником и управляйте устройствами Home Assistant с помощью Станции.",
+      "requirements": "Нужны root, библиотеки и модели со своей колонки, сервер Linux для распознавания и синтеза речи. Для ответов можно выбрать локальную ИИ-модель или внешний API. Проект собирается из исходников.",
+      "features": [
+        "Колонка распознаёт слово активации, подавляет эхо и управляет световым кольцом",
+        "Можно перебивать ответы и передавать на Станцию объявления из Home Assistant",
+        "В веб-панели доступны настройки и журнал диалогов"
+      ],
+      "compatibility": [
+        {"model":"midi","variant":"Cucumber","status":"tested","firmware":"0.369.1.50","note":"Основная модель автора. На устройстве проверены работа микрофонов и голосовая активация.","source":"https://github.com/alice-and-cheshire/cheshire/blob/main/docs/hardware.md"},
+        {"model":"mini1","status":"experimental","firmware":"1.304.4.15","note":"На первой Мини исследовали работу микрофонов и захват звука. Адаптация ещё идёт, полный набор функций не подтверждён.","source":"https://github.com/alice-and-cheshire/cheshire/blob/main/docs/mini-port.md"}
+      ]
+    },
     {
       "name": "OpenStation Max", "icon": "open-station", "category": "voice", "stars": 104,
       "repo": "https://github.com/Olegu621/OPENSTATION",

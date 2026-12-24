@@ -225,7 +225,7 @@ function showDetails(project, data) {
     ])
   );
   if (project.screenshot) {
-    const { file, alt, source, width, height } = project.screenshot;
+    const { file, alt, source, width, height, credit } = project.screenshot;
     const image = element('img', 'screenshot');
     image.alt = alt;
     image.width = width;
@@ -237,7 +237,8 @@ function showDetails(project, data) {
     image.src = file;
     detailContent.append(element('section', 'screenshot-section', [
       element('h3', 'detail-section-title', 'Как выглядит'),
-      frame
+      frame,
+      ...(credit ? [link('assets/screenshots/credits.txt', credit, 'proof')] : [])
     ]));
   }
   dialog.showModal();
