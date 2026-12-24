@@ -23,6 +23,7 @@
   "projects": [
     {
       "name": "Full Music", "icon": "light-disc", "category": "music", "stars": 4,
+      "slug": "full-music",
       "repo": "https://github.com/ryysel/Station-Music-Light",
       "screenshot": {
         "file": "assets/screenshots/full-music.webp",
@@ -60,6 +61,7 @@
     },
     {
       "name": "DuoWave Gateway", "icon": "voice-persona", "category": "voice", "stars": 12,
+      "slug": "duowave-gateway",
       "repo": "https://github.com/duowaveai/duowave",
       "screenshot": {
         "file": "assets/screenshots/duowave.png",
@@ -96,6 +98,7 @@
     },
     {
       "name": "station-suite", "icon": "sunrise", "category": "control", "stars": 0,
+      "slug": "station-suite",
       "repo": "https://github.com/websanya/station-suite",
       "description": "Превратите подсветку в ночник с плавным рассветом, а на дисплее чередуйте часы и погоду.",
       "requirements": "Нужна Станция на Linux с root. Для погоды, новостей и напоминаний нужен домашний сервер или VPS со службой station-companion-mcp. Для Telegram понадобится свой бот.",
@@ -113,6 +116,7 @@
     },
     {
       "name": "TV Audio Sync", "icon": "tv-sound", "category": "music", "stars": 1,
+      "slug": "tv-audio-sync",
       "repo": "https://github.com/07enzo07-cmd/tv-yandex-audio-sync",
       "description": "Выводите звук телевизора на Станцию по Wi-Fi и слушайте его одновременно через динамики ТВ и колонки.",
       "requirements": "Нужны root на Станции, телевизор и колонка в одной сети. Приёмник для колонки нужно собрать из исходников, а на ТВ установить отправитель для своей платформы.",
@@ -127,6 +131,7 @@
     },
     {
       "name": "Cheshire", "icon": "cat", "category": "voice", "stars": 0,
+      "slug": "cheshire",
       "repo": "https://github.com/alice-and-cheshire/cheshire",
       "description": "Замените Алису своим голосовым помощником и управляйте устройствами Home Assistant с помощью Станции.",
       "requirements": "Нужны root, библиотеки и модели со своей колонки, сервер Linux для распознавания и синтеза речи. Для ответов можно выбрать локальную ИИ-модель или внешний API. Проект собирается из исходников.",
@@ -142,6 +147,7 @@
     },
     {
       "name": "OpenStation Max", "icon": "open-station", "category": "voice", "stars": 104,
+      "slug": "openstation-max",
       "repo": "https://github.com/Olegu621/OPENSTATION",
       "screenshot": {
         "file": "assets/screenshots/openstation-max.png",
@@ -166,6 +172,7 @@
     },
     {
       "name": "Music Assistant для Станций", "icon": "music-library", "category": "music", "stars": 11,
+      "slug": "music-assistant",
       "repo": "https://github.com/trudenboy/ma-provider-yandex-station",
       "screenshot": {
         "file": "assets/screenshots/music-assistant-station.png",
@@ -188,6 +195,7 @@
     },
     {
       "name": "Station Wi-Fi Pairing", "icon": "wifi", "category": "control", "stars": 2,
+      "slug": "station-wifi-pairing",
       "repo": "https://github.com/Roboct424/ya-station-wifi-pairing",
       "description": "Подключайте Станцию к Wi-Fi звуковым сигналом с телефона или компьютера.",
       "requirements": "Станция в режиме настройки, имя сети, пароль и устройство с динамиком. Root и приложение Яндекса для передачи настроек не нужны. Привязка к аккаунту выполняется отдельно. WAV-файл и журнал приложения содержат данные сети. Храните их как пароль.",
@@ -203,6 +211,7 @@
     },
     {
       "name": "YaJarvis", "icon": "robot", "category": "voice", "stars": 145,
+      "slug": "yajarvis",
       "repo": "https://github.com/newfpv/YaJarvis",
       "screenshot": {
         "file": "assets/screenshots/yajarvis.png",
@@ -234,6 +243,7 @@
     },
     {
       "name": "YAM", "icon": "package-download", "category": "packages", "stars": 194,
+      "slug": "yam",
       "repo": "https://github.com/nyakokitsu/yam",
       "description": "Находите, устанавливайте и обновляйте пакеты прямо на Станции.",
       "requirements": "Для установки нужен доступ к колонке по ADB. Для поиска и установки по имени подключите реестр. Профиль платформы определяет формат пакета и сам по себе не подтверждает автозапуск.",
@@ -260,6 +270,7 @@
     },
     {
       "name": "Pulsar", "icon": "smart-home", "category": "voice", "stars": 151,
+      "slug": "pulsar",
       "repo": "https://github.com/Morvex885/pulsar",
       "description": "Управляйте домом голосом через Home Assistant и слушайте музыку без облака Яндекса.",
       "requirements": "Pulsar заменяет штатные службы Яндекса. Нужны root по ADB, компьютер для установки и Home Assistant 2025.x или новее с ESPHome и настроенным Assist.",
@@ -284,6 +295,7 @@
     },
     {
       "name": "yapanel-web", "icon": "panel", "category": "control", "stars": 107,
+      "slug": "yapanel-web",
       "repo": "https://github.com/dimap/yapanel-web",
       "screenshot": {
         "file": "assets/screenshots/yapanel-web.jpg",
@@ -314,6 +326,7 @@
     },
     {
       "name": "Spotiya", "icon": "phone-speaker", "category": "music", "stars": 62,
+      "slug": "spotiya",
       "repo": "https://github.com/klockky/spotiya",
       "description": "Выбирайте Станцию в Spotify Connect и управляйте музыкой с телефона или кнопками колонки.",
       "requirements": "Root и Spotify Premium. Для движка Spotify Soloist нужны отдельное дополнение и личный ключ Soloist API.",
@@ -329,6 +342,7 @@
     },
     {
       "name": "Soloist", "icon": "sing", "category": "music", "stars": 32,
+      "slug": "soloist",
       "repo": "https://github.com/Horohi/soloist-station-lite",
       "description": "Просите Алису найти песню в Spotify или переключайте треки на другом устройстве.",
       "requirements": "Root по ADB, 64-битное ядро Linux, Spotify Premium и ключ Soloist API. Для голосового поиска нужны данные приложения Spotify Developer. Android-версия Макс не поддерживается.",
@@ -366,6 +380,7 @@
     },
     {
       "name": "Alice × Apple Music", "icon": "album", "category": "music", "stars": 2,
+      "slug": "apple-music",
       "repo": "https://github.com/awtainq/Alice-apple-music",
       "description": "Просите Алису найти и включить музыку из Apple Music прямо на Станции.",
       "requirements": "Подписка Apple Music, собственный профиль, root, Entware с FFmpeg и Luna с поддержкой бинарных плагинов.",
@@ -389,6 +404,7 @@
     },
     {
       "name": "soundya", "icon": "cloud", "category": "music", "stars": 41,
+      "slug": "soundya",
       "repo": "https://github.com/rodyatotu/soundya",
       "screenshot": {
         "file": "assets/screenshots/soundya.jpg",
@@ -413,6 +429,7 @@
     },
     {
       "name": "ytm-alice", "icon": "play-disc", "category": "music", "stars": 40,
+      "slug": "ytm-alice",
       "repo": "https://github.com/SPAWNRYS-ban/ytm-alice",
       "description": "Ищите музыку на YouTube Music голосом и отправляйте треки на Станцию с телефона.",
       "requirements": "YAM v2 и доступ к YouTube. Общедоступные треки можно слушать без аккаунта. Для лайков и личных плейлистов нужен вход. Веб-панель доступна в домашней сети без пароля.",
@@ -456,6 +473,7 @@
     },
     {
       "name": "Luna", "icon": "moon", "category": "packages", "stars": 28,
+      "slug": "luna",
       "repo": "https://github.com/nyakokitsu/luna",
       "description": "Запускайте плагины на Станции и управляйте ими из браузера.",
       "requirements": "Root и подходящая сборка Luna для вашей модели. Можно установить через YAM v2 или с компьютера. Плагину может понадобиться отдельное разрешение на запуск.",
@@ -484,6 +502,7 @@
     },
     {
       "name": "ChatGPT Voice", "icon": "double-chat", "category": "voice", "stars": 20,
+      "slug": "chatgpt-voice",
       "repo": "https://github.com/hu553in/yandex-station-chatgpt-voice",
       "description": "Скажите «Яндекс» для разговора с ChatGPT или «Алиса» для штатных команд.",
       "requirements": "Root по ADB, действующие службы Алисы и аккаунт с доступом к ChatGPT Voice. Действуют лимиты вашего аккаунта. Ключ OpenAI API не требуется.",
@@ -498,6 +517,7 @@
     },
     {
       "name": "Alisa Voice", "icon": "voice-chat", "category": "voice", "stars": 96,
+      "slug": "alisa-voice",
       "repo": "https://github.com/rison1337/Alisa-ChatGPT-voice-assistant",
       "description": "Ведите голосовые чаты с ChatGPT и возвращайтесь к Алисе одной командой.",
       "requirements": "Аккаунт ChatGPT, root и SSH. Нативный режим устанавливается с Windows или Linux и работает на колонке. Для браузерного моста нужен постоянно включённый Linux-компьютер. Мост поддерживается только на Лайт 2 и Мини 2.",
@@ -518,6 +538,7 @@
     },
     {
       "name": "yastationd", "icon": "firmware-chip", "category": "voice", "stars": 8,
+      "slug": "yastationd",
       "repo": "https://github.com/celebeing/yastationd",
       "description": "Замените Алису на Home Assistant Assist и управляйте голосом, музыкой и светом в локальной сети.",
       "requirements": "Для установки нужен SSH-доступ к Станции. Для голоса нужен Home Assistant с Wyoming, для управления и датчиков — MQTT, для музыки — Music Assistant. Штатный ассистент отключается.",
@@ -535,6 +556,7 @@
     },
     {
       "name": "Alice Control Center", "icon": "light-controls", "category": "control", "stars": 14,
+      "slug": "alice-control-center",
       "repo": "https://github.com/chrometechhype/alice-control-center",
       "description": "Настройте свет, звуки и сценарии Станции с компьютера или телефона.",
       "requirements": "Компьютер с Node.js 20+ и npm, root по SSH и общая локальная сеть. Панель работает на компьютере. Поддержка Bluetooth и подсветки зависит от прошивки.",
@@ -554,6 +576,7 @@
     },
     {
       "name": "Station AirPlay для Luna", "icon": "airplay", "category": "music", "stars": 9,
+      "slug": "station-airplay-luna",
       "repo": "https://github.com/ryysel/Station-airplay",
       "screenshot": {
         "file": "assets/screenshots/station-airplay.jpg",
@@ -590,6 +613,7 @@
     },
     {
       "name": "NabuStation", "icon": "tv", "category": "voice", "stars": 8,
+      "slug": "nabustation",
       "repo": "https://github.com/qwikly3/NabuStation",
       "description": "Превратите Станцию в голосового помощника Home Assistant или медиаплеер для телевизора.",
       "requirements": "Нужна Станция 1 с root. Голосовой режим требует Debian, SSH и Home Assistant 2024.8+. Для ТВ используется Android 6. Музыкальные модули подключаются отдельно.",
@@ -605,6 +629,7 @@
     },
     {
       "name": "midipult", "icon": "remote", "category": "control", "stars": 17,
+      "slug": "midipult",
       "repo": "https://github.com/RoBiN19666/midipult",
       "screenshot": {
         "file": "assets/screenshots/midipult.jpg",
@@ -627,6 +652,7 @@
     },
     {
       "name": "Плеер «Звук»", "icon": "headphones", "category": "music", "stars": 9,
+      "slug": "zvuk",
       "repo": "https://github.com/derangedabbot/zvuk-yandex-station-player",
       "screenshot": {
         "file": "assets/screenshots/zvuk.jpg",
@@ -648,6 +674,7 @@
     },
     {
       "name": "NOEMA Alice", "icon": "offline-home", "category": "voice", "stars": 18,
+      "slug": "noema-alice",
       "repo": "https://github.com/e2ret/noema-alice",
       "description": "Управляйте домом голосом с локальным распознаванием речи без облака Яндекса.",
       "requirements": "Станция Мини 1, сервер для локального моста и Home Assistant с Assist, распознаванием и синтезом речи. Инструкция проекта предусматривает сброс и повторную привязку колонки.",
@@ -662,6 +689,7 @@
     },
     {
       "name": "Quasar Bridge", "icon": "route", "category": "voice", "stars": 131,
+      "slug": "quasar-bridge",
       "repo": "https://github.com/skrashevich/quasar-bridge",
       "screenshot": {
         "file": "assets/screenshots/quasar-bridge.png",
@@ -686,6 +714,7 @@
     },
     {
       "name": "station-airplay (Go)", "icon": "receiver", "category": "music", "stars": 8,
+      "slug": "station-airplay-go",
       "repo": "https://github.com/skrashevich/station-airplay",
       "description": "Передавайте звук с iPhone на Станцию по AirPlay 2 без установки Luna.",
       "requirements": "Root и Linux с glibc и ALSA. Нужна общая сеть с поддержкой mDNS. Вывод звука в Android ARM64 экспериментальный. Android ARMv7 не поддерживается.",
@@ -714,6 +743,7 @@
     },
     {
       "name": "station-wakeword", "icon": "listen", "category": "voice", "stars": 42,
+      "slug": "station-wakeword",
       "repo": "https://github.com/tangenx/station-wakeword",
       "description": "Научите Станцию откликаться на своё слово, например «Джарвис».",
       "requirements": "Root по ADB или SSH и 64-битная Linux-прошивка со штатной Алисой. Стрит, Макс и Станция 1 не поддерживаются.",
@@ -738,6 +768,7 @@
     },
     {
       "name": "Yandex Quasar", "icon": "home-clock", "category": "voice", "stars": 15,
+      "slug": "yandex-quasar",
       "repo": "https://github.com/darkdarin/yandex-quasar",
       "description": "Зовите Алису, чтобы управлять домом через Assist, ставить будильники и слушать музыку.",
       "requirements": "Root по SSH или ADB, Home Assistant с HACS, Quasar Adapter и русскоязычный Assist в одной сети со Станцией. Для музыки нужен Music Assistant.",

@@ -1,3 +1,12 @@
+export function withSnapshot(catalog, github) {
+  if (!github) return catalog;
+  return {
+    ...catalog,
+    githubCheckedAt: github.checkedAt,
+    projects: catalog.projects.map(project => ({ ...project, ...github.repositories[project.repo] }))
+  };
+}
+
 function normalize(value) {
   return value.toLocaleLowerCase('ru').replaceAll('ё', 'е');
 }

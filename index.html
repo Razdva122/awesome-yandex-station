@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Каталог программ для Яндекс Станций с root-доступом. Поиск по программам, категории, сведения о совместимости и ссылки на GitHub.">
+  <meta name="description" content="Программы и плагины для Яндекс Станций с Алисой. Сравните музыкальные сервисы, ИИ-ассистентов и интеграции с умным домом. Проверенные модели, прошивки, root и установка через YAM.">
   <meta name="theme-color" content="#101015">
-  <title>awesome-yandex-station | каталог программ</title>
+  <title>Программы для Яндекс Станций с Алисой — awesome-yandex-station</title>
+  <!-- discovery -->
   <link rel="icon" href="assets/station-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="app.mjs"></script>
@@ -26,8 +27,8 @@
     <section class="hero" aria-labelledby="title">
       <img class="hero-image" src="assets/station.jpg" alt="" width="1250" height="833" fetchpriority="high">
       <div class="hero-content">
-        <h1 id="title">Программы для<br>Яндекс Станций</h1>
-        <p>Найдите программу для своей Станции. В подробностях указаны проверенные модели, прошивки и требования к root-доступу.</p>
+        <h1 id="title">Программы для <br>Яндекс Станций</h1>
+        <p>Музыка, голосовые помощники и умный дом. Узнайте, что работает на вашей Станции с Алисой, какая нужна прошивка и нужен ли root.</p>
         <a class="primary-button" href="#catalog">Открыть каталог <span data-icon="down" aria-hidden="true"></span></a>
       </div>
     </section>
@@ -69,7 +70,7 @@
         <span class="muted sort-note" id="sort-note">По звёздам GitHub</span>
       </div>
       <p class="loading" id="loading" role="status">Загружаем каталог…</p>
-      <noscript><p>Для поиска и карточек нужен JavaScript. Список программ доступен в <a href="catalog.json">данных каталога</a>.</p></noscript>
+      <noscript><p>Для поиска по странице используйте возможности браузера. <a class="proof" href="catalog.json">Данные каталога</a></p></noscript>
       <div class="project-grid" id="projects"></div>
     </section>
   </main>
@@ -80,6 +81,7 @@
       <span>awesome-yandex-station</span>
     </a>
     <p>Совместимость указана по документации и отчётам участников. Проверки относятся к указанным версиям и функциям.</p>
+    <!-- resources -->
   </footer>
 
   <dialog id="details" aria-labelledby="project-title">

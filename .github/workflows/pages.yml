@@ -59,14 +59,7 @@ jobs:
           node-version: '24'
       - run: node --test
       - name: Подготовить файлы сайта
-        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-        run: |
-          mkdir _site
-          cp index.html styles.css app.mjs icons.mjs catalog.mjs catalog.json github.json _site/
-          cp -R assets _site/
-          commit=$(git rev-parse HEAD)
-          sed -i -e "s/styles\.css\"/styles.css?v=$commit\"/" -e "s/app\.mjs\"/app.mjs?v=$commit\"/" _site/index.html
-          sed -i -E "s/(catalog|icons)\.mjs'/\1.mjs?v=$commit'/g" _site/app.mjs
+        run: node scripts/build-site.mjs "${{ steps.revision.outputs.commit }}"
       - uses: actions/upload-pages-artifact@v4
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
