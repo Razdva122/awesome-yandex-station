@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T11:38:07.110Z",
+  "checkedAt": "2026-12-26T11:04:32.516Z",
   "repositories": {
     "https://github.com/ryysel/Station-Music-Light": {
       "stars": 4,
@@ -20,9 +20,9 @@
     "https://github.com/websanya/station-suite": {
       "stars": 0,
       "release": {
-        "version": "v0.3.0",
-        "publishedAt": "2026-12-25T07:52:17Z",
-        "url": "https://github.com/websanya/station-suite/releases/tag/v0.3.0"
+        "version": "v0.4.1",
+        "publishedAt": "2026-12-26T03:51:54Z",
+        "url": "https://github.com/websanya/station-suite/releases/tag/v0.4.1"
       }
     },
     "https://github.com/07enzo07-cmd/tv-yandex-audio-sync": {
@@ -34,11 +34,11 @@
       "release": null
     },
     "https://github.com/Olegu621/OPENSTATION": {
-      "stars": 118,
+      "stars": 122,
       "release": {
-        "version": "v2.0.33",
-        "publishedAt": "2026-12-24T22:24:21Z",
-        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.33"
+        "version": "v2.0.39",
+        "publishedAt": "2026-12-26T10:40:24Z",
+        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.39"
       }
     },
     "https://github.com/trudenboy/ma-provider-yandex-station": {
@@ -58,7 +58,7 @@
       }
     },
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 187,
+      "stars": 233,
       "release": {
         "version": "v0.11.5",
         "publishedAt": "2026-12-25T02:55:58Z",
@@ -100,22 +100,22 @@
     "https://github.com/Horohi/soloist-station-lite": {
       "stars": 33,
       "release": {
-        "version": "v1.6.2",
-        "publishedAt": "2026-12-05T07:28:55Z",
-        "url": "https://github.com/Horohi/soloist-station-lite/releases/tag/v1.6.2",
+        "version": "v1.6.3",
+        "publishedAt": "2026-12-26T08:11:19Z",
+        "url": "https://github.com/Horohi/soloist-station-lite/releases/tag/v1.6.3",
         "packages": [
-          "horohi-soloist-1.6.2-bergamot.yampkg",
-          "horohi-soloist-1.6.2-cucumber.yampkg",
-          "horohi-soloist-1.6.2-orion.yampkg",
-          "horohi-soloist-1.6.2-pickle.yampkg",
-          "horohi-soloist-1.6.2-plum.yampkg",
-          "horohi-soloist-1.6.2-yandexmicro.yampkg",
-          "horohi-soloist-1.6.2-yandexmidi.yampkg",
-          "horohi-soloist-1.6.2-yandexmini.yampkg",
-          "horohi-soloist-1.6.2-yandexmini_2.yampkg",
-          "horohi-soloist-1.6.2-yandexplum.yampkg",
-          "horohi-soloist-1.6.2-yandexstation.yampkg",
-          "horohi-soloist-1.6.2-yandexstation_2.yampkg"
+          "horohi-soloist-1.6.3-bergamot.yampkg",
+          "horohi-soloist-1.6.3-cucumber.yampkg",
+          "horohi-soloist-1.6.3-orion.yampkg",
+          "horohi-soloist-1.6.3-pickle.yampkg",
+          "horohi-soloist-1.6.3-plum.yampkg",
+          "horohi-soloist-1.6.3-yandexmicro.yampkg",
+          "horohi-soloist-1.6.3-yandexmidi.yampkg",
+          "horohi-soloist-1.6.3-yandexmini.yampkg",
+          "horohi-soloist-1.6.3-yandexmini_2.yampkg",
+          "horohi-soloist-1.6.3-yandexplum.yampkg",
+          "horohi-soloist-1.6.3-yandexstation.yampkg",
+          "horohi-soloist-1.6.3-yandexstation_2.yampkg"
         ]
       }
     },
@@ -171,7 +171,7 @@
       "release": null
     },
     "https://github.com/rison1337/Alisa-ChatGPT-voice-assistant": {
-      "stars": 98,
+      "stars": 100,
       "release": {
         "version": "v0.3.12",
         "publishedAt": "2026-12-03T15:16:02Z",
@@ -189,9 +189,9 @@
     "https://github.com/chrometechhype/alice-control-center": {
       "stars": 14,
       "release": {
-        "version": "v1.0.0-alpha.32",
-        "publishedAt": "2026-12-22T21:12:29Z",
-        "url": "https://github.com/chrometechhype/alice-control-center/releases/tag/v1.0.0-alpha.32"
+        "version": "v1.0.0-alpha.33",
+        "publishedAt": "2026-12-25T20:01:27Z",
+        "url": "https://github.com/chrometechhype/alice-control-center/releases/tag/v1.0.0-alpha.33"
       }
     },
     "https://github.com/ryysel/Station-airplay": {
@@ -211,7 +211,7 @@
       }
     },
     "https://github.com/RoBiN19666/midipult": {
-      "stars": 17,
+      "stars": 18,
       "release": {
         "version": "v0.9.0",
         "publishedAt": "2026-12-21T19:14:04Z",
