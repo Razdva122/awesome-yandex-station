@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-27T11:14:59.240Z",
+  "checkedAt": "2026-12-28T13:21:28.517Z",
   "repositories": {
     "https://github.com/ryysel/Station-Music-Light": {
-      "stars": 4,
+      "stars": 5,
       "release": {
         "version": "v0.2.6",
         "publishedAt": "2026-12-13T13:21:10Z",
@@ -12,9 +12,9 @@
     "https://github.com/duowaveai/duowave": {
       "stars": 13,
       "release": {
-        "version": "v0.44.0",
-        "publishedAt": "2026-12-25T05:59:56Z",
-        "url": "https://github.com/duowaveai/duowave/releases/tag/v0.44.0"
+        "version": "v0.45.0",
+        "publishedAt": "2026-12-28T07:53:29Z",
+        "url": "https://github.com/duowaveai/duowave/releases/tag/v0.45.0"
       }
     },
     "https://github.com/websanya/station-suite": {
@@ -34,11 +34,11 @@
       "release": null
     },
     "https://github.com/Olegu621/OPENSTATION": {
-      "stars": 124,
+      "stars": 127,
       "release": {
-        "version": "v2.0.41",
-        "publishedAt": "2026-12-27T03:02:19Z",
-        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.41"
+        "version": "v2.0.46",
+        "publishedAt": "2026-12-27T20:36:40Z",
+        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.46"
       }
     },
     "https://github.com/trudenboy/ma-provider-yandex-station": {
@@ -58,11 +58,11 @@
       }
     },
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 509,
+      "stars": 766,
       "release": {
-        "version": "v0.11.7",
-        "publishedAt": "2026-12-26T14:10:39Z",
-        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.11.7"
+        "version": "v0.11.8",
+        "publishedAt": "2026-12-27T20:20:04Z",
+        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.11.8"
       }
     },
     "https://github.com/nyakokitsu/yam": {
@@ -74,7 +74,7 @@
       }
     },
     "https://github.com/Morvex885/pulsar": {
-      "stars": 154,
+      "stars": 155,
       "release": {
         "version": "v0.10.0",
         "publishedAt": "2026-12-25T08:50:45Z",
@@ -120,7 +120,7 @@
       }
     },
     "https://github.com/awtainq/Alice-apple-music": {
-      "stars": 2,
+      "stars": 3,
       "release": {
         "version": "v0.3.8",
         "publishedAt": "2026-11-02T21:30:31Z",
@@ -171,7 +171,7 @@
       "release": null
     },
     "https://github.com/rison1337/Alisa-ChatGPT-voice-assistant": {
-      "stars": 102,
+      "stars": 104,
       "release": {
         "version": "v0.3.12",
         "publishedAt": "2026-12-03T15:16:02Z",
@@ -189,9 +189,9 @@
     "https://github.com/chrometechhype/alice-control-center": {
       "stars": 14,
       "release": {
-        "version": "v1.0.0-alpha.33",
-        "publishedAt": "2026-12-25T20:01:27Z",
-        "url": "https://github.com/chrometechhype/alice-control-center/releases/tag/v1.0.0-alpha.33"
+        "version": "v2.0.1",
+        "publishedAt": "2026-12-27T17:55:25Z",
+        "url": "https://github.com/chrometechhype/alice-control-center/releases/tag/v2.0.1"
       }
     },
     "https://github.com/ryysel/Station-airplay": {
@@ -227,7 +227,7 @@
       "release": null
     },
     "https://github.com/skrashevich/quasar-bridge": {
-      "stars": 133,
+      "stars": 134,
       "release": {
         "version": "v0.8.2",
         "publishedAt": "2026-11-22T11:20:42Z",
@@ -264,7 +264,7 @@
       }
     },
     "https://github.com/darkdarin/yandex-quasar": {
-      "stars": 15,
+      "stars": 16,
       "release": {
         "version": "v0.2.28",
         "publishedAt": "2026-11-26T10:52:07Z",
