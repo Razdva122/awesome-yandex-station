@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T13:21:28.517Z",
+  "checkedAt": "2026-12-29T12:46:04.636Z",
   "repositories": {
     "https://github.com/ryysel/Station-Music-Light": {
       "stars": 5,
@@ -10,11 +10,11 @@
       }
     },
     "https://github.com/duowaveai/duowave": {
-      "stars": 13,
+      "stars": 15,
       "release": {
-        "version": "v0.45.0",
-        "publishedAt": "2026-12-28T07:53:29Z",
-        "url": "https://github.com/duowaveai/duowave/releases/tag/v0.45.0"
+        "version": "v0.46.0",
+        "publishedAt": "2026-12-29T10:19:36Z",
+        "url": "https://github.com/duowaveai/duowave/releases/tag/v0.46.0"
       }
     },
     "https://github.com/websanya/station-suite": {
@@ -34,11 +34,11 @@
       "release": null
     },
     "https://github.com/Olegu621/OPENSTATION": {
-      "stars": 127,
+      "stars": 129,
       "release": {
-        "version": "v2.0.46",
-        "publishedAt": "2026-12-27T20:36:40Z",
-        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.46"
+        "version": "v2.0.48",
+        "publishedAt": "2026-12-28T18:04:50Z",
+        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.48"
       }
     },
     "https://github.com/trudenboy/ma-provider-yandex-station": {
@@ -58,15 +58,15 @@
       }
     },
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 766,
+      "stars": 900,
       "release": {
-        "version": "v0.11.8",
-        "publishedAt": "2026-12-27T20:20:04Z",
-        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.11.8"
+        "version": "v0.11.9",
+        "publishedAt": "2026-12-29T10:50:40Z",
+        "url": "https://github.com/newfpv/YaJarvis/releases/tag/v0.11.9"
       }
     },
     "https://github.com/nyakokitsu/yam": {
-      "stars": 195,
+      "stars": 196,
       "release": {
         "version": "yam-v0.2.5",
         "publishedAt": "2026-10-31T17:57:19Z",
@@ -74,7 +74,7 @@
       }
     },
     "https://github.com/Morvex885/pulsar": {
-      "stars": 155,
+      "stars": 157,
       "release": {
         "version": "v0.10.0",
         "publishedAt": "2026-12-25T08:50:45Z",
@@ -211,7 +211,7 @@
       }
     },
     "https://github.com/RoBiN19666/midipult": {
-      "stars": 18,
+      "stars": 19,
       "release": {
         "version": "v0.9.0",
         "publishedAt": "2026-12-21T19:14:04Z",
@@ -227,7 +227,7 @@
       "release": null
     },
     "https://github.com/skrashevich/quasar-bridge": {
-      "stars": 134,
+      "stars": 135,
       "release": {
         "version": "v0.8.2",
         "publishedAt": "2026-11-22T11:20:42Z",
