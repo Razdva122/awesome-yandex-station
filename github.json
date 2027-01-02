@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T12:56:02.255Z",
+  "checkedAt": "2027-01-02T11:36:15.359Z",
   "repositories": {
     "https://github.com/ryysel/Station-Music-Light": {
       "stars": 5,
@@ -20,9 +20,9 @@
     "https://github.com/websanya/station-suite": {
       "stars": 0,
       "release": {
-        "version": "v0.9.0",
-        "publishedAt": "2026-12-30T05:04:37Z",
-        "url": "https://github.com/websanya/station-suite/releases/tag/v0.9.0"
+        "version": "v0.9.3",
+        "publishedAt": "2027-01-02T03:20:39Z",
+        "url": "https://github.com/websanya/station-suite/releases/tag/v0.9.3"
       }
     },
     "https://github.com/07enzo07-cmd/tv-yandex-audio-sync": {
@@ -34,11 +34,11 @@
       "release": null
     },
     "https://github.com/Olegu621/OPENSTATION": {
-      "stars": 134,
+      "stars": 137,
       "release": {
-        "version": "v2.0.54",
-        "publishedAt": "2026-12-31T17:53:12Z",
-        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.54"
+        "version": "v2.0.56",
+        "publishedAt": "2027-01-02T08:59:40Z",
+        "url": "https://github.com/Olegu621/OPENSTATION/releases/tag/v2.0.56"
       }
     },
     "https://github.com/trudenboy/ma-provider-yandex-station": {
@@ -58,7 +58,7 @@
       }
     },
     "https://github.com/newfpv/YaJarvis": {
-      "stars": 1138,
+      "stars": 1194,
       "release": {
         "version": "v0.11.9",
         "publishedAt": "2026-12-29T10:50:40Z",
@@ -74,7 +74,7 @@
       }
     },
     "https://github.com/Morvex885/pulsar": {
-      "stars": 160,
+      "stars": 162,
       "release": {
         "version": "v0.10.0",
         "publishedAt": "2026-12-25T08:50:45Z",
@@ -82,7 +82,7 @@
       }
     },
     "https://github.com/dimap/yapanel-web": {
-      "stars": 106,
+      "stars": 107,
       "release": {
         "version": "v0.3.1",
         "publishedAt": "2026-11-08T23:07:41Z",
@@ -98,24 +98,24 @@
       }
     },
     "https://github.com/Horohi/soloist-station-lite": {
-      "stars": 34,
+      "stars": 36,
       "release": {
-        "version": "v1.6.4",
-        "publishedAt": "2026-12-30T12:27:40Z",
-        "url": "https://github.com/Horohi/soloist-station-lite/releases/tag/v1.6.4",
+        "version": "v1.6.5",
+        "publishedAt": "2027-01-01T21:49:21Z",
+        "url": "https://github.com/Horohi/soloist-station-lite/releases/tag/v1.6.5",
         "packages": [
-          "horohi-soloist-1.6.4-bergamot.yampkg",
-          "horohi-soloist-1.6.4-cucumber.yampkg",
-          "horohi-soloist-1.6.4-orion.yampkg",
-          "horohi-soloist-1.6.4-pickle.yampkg",
-          "horohi-soloist-1.6.4-plum.yampkg",
-          "horohi-soloist-1.6.4-yandexmicro.yampkg",
-          "horohi-soloist-1.6.4-yandexmidi.yampkg",
-          "horohi-soloist-1.6.4-yandexmini.yampkg",
-          "horohi-soloist-1.6.4-yandexmini_2.yampkg",
-          "horohi-soloist-1.6.4-yandexplum.yampkg",
-          "horohi-soloist-1.6.4-yandexstation.yampkg",
-          "horohi-soloist-1.6.4-yandexstation_2.yampkg"
+          "horohi-soloist-1.6.5-bergamot.yampkg",
+          "horohi-soloist-1.6.5-cucumber.yampkg",
+          "horohi-soloist-1.6.5-orion.yampkg",
+          "horohi-soloist-1.6.5-pickle.yampkg",
+          "horohi-soloist-1.6.5-plum.yampkg",
+          "horohi-soloist-1.6.5-yandexmicro.yampkg",
+          "horohi-soloist-1.6.5-yandexmidi.yampkg",
+          "horohi-soloist-1.6.5-yandexmini.yampkg",
+          "horohi-soloist-1.6.5-yandexmini_2.yampkg",
+          "horohi-soloist-1.6.5-yandexplum.yampkg",
+          "horohi-soloist-1.6.5-yandexstation.yampkg",
+          "horohi-soloist-1.6.5-yandexstation_2.yampkg"
         ]
       }
     },
@@ -139,7 +139,7 @@
       }
     },
     "https://github.com/SPAWNRYS-ban/ytm-alice": {
-      "stars": 43,
+      "stars": 44,
       "release": {
         "version": "v0.7.8",
         "publishedAt": "2026-12-10T05:34:17Z",
@@ -171,7 +171,7 @@
       "release": null
     },
     "https://github.com/rison1337/Alisa-ChatGPT-voice-assistant": {
-      "stars": 107,
+      "stars": 111,
       "release": {
         "version": "v0.3.12",
         "publishedAt": "2026-12-03T15:16:02Z",
@@ -227,7 +227,7 @@
       "release": null
     },
     "https://github.com/skrashevich/quasar-bridge": {
-      "stars": 138,
+      "stars": 140,
       "release": {
         "version": "v0.8.2",
         "publishedAt": "2026-11-22T11:20:42Z",
